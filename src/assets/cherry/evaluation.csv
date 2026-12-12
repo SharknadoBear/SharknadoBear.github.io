@@ -1,0 +1,509 @@
+site,issue,lead,stage,model,lower,predicted,upper,observed,error,covered,width
+dc-tidal-basin,2021-03-01,10,green_buds,Calendar,2021-03-01,2021-03-05,2021-03-16,2021-03-11,-6,1,15
+dc-tidal-basin,2021-03-01,10,green_buds,HRRR + GEFS,2021-03-09,2021-03-17,2021-03-29,2021-03-11,6,1,20
+dc-tidal-basin,2021-03-01,10,green_buds,Chill + heat,2021-03-08,2021-03-16,2021-03-28,2021-03-11,5,1,20
+dc-tidal-basin,2021-03-01,10,green_buds,Historic weather,2021-03-04,2021-03-14,2021-03-27,2021-03-11,3,1,23
+dc-tidal-basin,2021-03-01,10,green_buds,HRRR + analogs,2021-03-06,2021-03-14,2021-03-28,2021-03-11,3,1,22
+dc-tidal-basin,2021-03-01,10,green_buds,Observed days 1–2,2021-03-09,2021-03-17,2021-03-29,2021-03-11,6,1,20
+dc-tidal-basin,2021-03-01,10,green_buds,Observed after day 7,2021-03-10,2021-03-12,2021-03-18,2021-03-11,1,1,8
+dc-tidal-basin,2021-03-01,10,green_buds,Observed future weather,2021-03-09,2021-03-12,2021-03-17,2021-03-11,1,1,8
+dc-tidal-basin,2021-03-01,10,green_buds,Legacy HRRR,2021-03-04,2021-03-13,2021-03-26,2021-03-11,2,1,22
+dc-tidal-basin,2021-03-01,15,florets_visible,Calendar,2021-03-08,2021-03-13,2021-03-23,2021-03-16,-3,1,15
+dc-tidal-basin,2021-03-01,15,florets_visible,HRRR + GEFS,2021-03-16,2021-03-26,2021-04-05,2021-03-16,10,1,20
+dc-tidal-basin,2021-03-01,15,florets_visible,Chill + heat,2021-03-15,2021-03-26,2021-04-04,2021-03-16,10,1,20
+dc-tidal-basin,2021-03-01,15,florets_visible,Historic weather,2021-03-12,2021-03-24,2021-04-03,2021-03-16,8,1,22
+dc-tidal-basin,2021-03-01,15,florets_visible,HRRR + analogs,2021-03-13,2021-03-25,2021-04-03,2021-03-16,9,1,21
+dc-tidal-basin,2021-03-01,15,florets_visible,Observed days 1–2,2021-03-15,2021-03-26,2021-04-04,2021-03-16,10,1,20
+dc-tidal-basin,2021-03-01,15,florets_visible,Observed after day 7,2021-03-13,2021-03-21,2021-03-25,2021-03-16,5,1,12
+dc-tidal-basin,2021-03-01,15,florets_visible,Observed future weather,2021-03-12,2021-03-21,2021-03-24,2021-03-16,5,1,12
+dc-tidal-basin,2021-03-01,15,florets_visible,Legacy HRRR,2021-03-12,2021-03-22,2021-04-02,2021-03-16,6,1,21
+dc-tidal-basin,2021-03-01,21,extension_of_florets,Calendar,2021-03-12,2021-03-18,2021-03-31,2021-03-22,-4,1,19
+dc-tidal-basin,2021-03-01,21,extension_of_florets,HRRR + GEFS,2021-03-19,2021-03-30,2021-04-08,2021-03-22,8,1,20
+dc-tidal-basin,2021-03-01,21,extension_of_florets,Chill + heat,2021-03-20,2021-03-30,2021-04-08,2021-03-22,8,1,19
+dc-tidal-basin,2021-03-01,21,extension_of_florets,Historic weather,2021-03-15,2021-03-28,2021-04-07,2021-03-22,6,1,23
+dc-tidal-basin,2021-03-01,21,extension_of_florets,HRRR + analogs,2021-03-16,2021-03-28,2021-04-07,2021-03-22,6,1,22
+dc-tidal-basin,2021-03-01,21,extension_of_florets,Observed days 1–2,2021-03-19,2021-03-30,2021-04-08,2021-03-22,8,1,20
+dc-tidal-basin,2021-03-01,21,extension_of_florets,Observed after day 7,2021-03-18,2021-03-24,2021-03-26,2021-03-22,2,1,8
+dc-tidal-basin,2021-03-01,21,extension_of_florets,Observed future weather,2021-03-18,2021-03-23,2021-03-26,2021-03-22,1,1,8
+dc-tidal-basin,2021-03-01,21,extension_of_florets,Legacy HRRR,2021-03-16,2021-03-27,2021-04-06,2021-03-22,5,1,21
+dc-tidal-basin,2021-03-01,23,peduncle_elongation,Calendar,2021-03-14,2021-03-23,2021-04-04,2021-03-24,-1,1,21
+dc-tidal-basin,2021-03-01,23,peduncle_elongation,HRRR + GEFS,2021-03-21,2021-04-02,2021-04-10,2021-03-24,9,1,20
+dc-tidal-basin,2021-03-01,23,peduncle_elongation,Chill + heat,2021-03-23,2021-04-02,2021-04-10,2021-03-24,9,1,18
+dc-tidal-basin,2021-03-01,23,peduncle_elongation,Historic weather,2021-03-18,2021-03-31,2021-04-09,2021-03-24,7,1,22
+dc-tidal-basin,2021-03-01,23,peduncle_elongation,HRRR + analogs,2021-03-20,2021-04-01,2021-04-09,2021-03-24,8,1,20
+dc-tidal-basin,2021-03-01,23,peduncle_elongation,Observed days 1–2,2021-03-21,2021-04-02,2021-04-10,2021-03-24,9,1,20
+dc-tidal-basin,2021-03-01,23,peduncle_elongation,Observed after day 7,2021-03-22,2021-03-26,2021-03-28,2021-03-24,2,1,6
+dc-tidal-basin,2021-03-01,23,peduncle_elongation,Observed future weather,2021-03-22,2021-03-25,2021-03-28,2021-03-24,1,1,6
+dc-tidal-basin,2021-03-01,23,peduncle_elongation,Legacy HRRR,2021-03-19,2021-03-30,2021-04-09,2021-03-24,6,1,21
+dc-tidal-basin,2021-03-01,25,puffy_white,Calendar,2021-03-16,2021-03-27,2021-04-07,2021-03-26,1,1,22
+dc-tidal-basin,2021-03-01,25,puffy_white,HRRR + GEFS,2021-03-24,2021-04-04,2021-04-12,2021-03-26,9,1,19
+dc-tidal-basin,2021-03-01,25,puffy_white,Chill + heat,2021-03-26,2021-04-05,2021-04-12,2021-03-26,10,1,17
+dc-tidal-basin,2021-03-01,25,puffy_white,Historic weather,2021-03-21,2021-04-03,2021-04-11,2021-03-26,8,1,21
+dc-tidal-basin,2021-03-01,25,puffy_white,HRRR + analogs,2021-03-22,2021-04-03,2021-04-12,2021-03-26,8,1,21
+dc-tidal-basin,2021-03-01,25,puffy_white,Observed days 1–2,2021-03-24,2021-04-04,2021-04-12,2021-03-26,9,1,19
+dc-tidal-basin,2021-03-01,25,puffy_white,Observed after day 7,2021-03-24,2021-03-27,2021-03-30,2021-03-26,1,1,6
+dc-tidal-basin,2021-03-01,25,puffy_white,Observed future weather,2021-03-23,2021-03-27,2021-03-30,2021-03-26,1,1,7
+dc-tidal-basin,2021-03-01,25,puffy_white,Legacy HRRR,2021-03-21,2021-04-02,2021-04-11,2021-03-26,7,1,21
+dc-tidal-basin,2021-03-01,27,peak_bloom,Calendar,2021-03-20,2021-03-31,2021-04-10,2021-03-28,3,1,21
+dc-tidal-basin,2021-03-01,27,peak_bloom,HRRR + GEFS,2021-03-29,2021-04-08,2021-04-16,2021-03-28,11,0,18
+dc-tidal-basin,2021-03-01,27,peak_bloom,Chill + heat,2021-03-30,2021-04-08,2021-04-16,2021-03-28,11,0,17
+dc-tidal-basin,2021-03-01,27,peak_bloom,Historic weather,2021-03-25,2021-04-07,2021-04-15,2021-03-28,10,1,21
+dc-tidal-basin,2021-03-01,27,peak_bloom,HRRR + analogs,2021-03-27,2021-04-07,2021-04-15,2021-03-28,10,1,19
+dc-tidal-basin,2021-03-01,27,peak_bloom,Observed days 1–2,2021-03-28,2021-04-08,2021-04-16,2021-03-28,11,1,19
+dc-tidal-basin,2021-03-01,27,peak_bloom,Observed after day 7,2021-03-26,2021-03-30,2021-04-06,2021-03-28,2,1,11
+dc-tidal-basin,2021-03-01,27,peak_bloom,Observed future weather,2021-03-26,2021-03-29,2021-04-06,2021-03-28,1,1,11
+dc-tidal-basin,2021-03-01,27,peak_bloom,Legacy HRRR,2021-03-26,2021-04-06,2021-04-14,2021-03-28,9,1,19
+dc-tidal-basin,2021-03-15,1,florets_visible,Calendar,2021-03-15,2021-03-15,2021-03-23,2021-03-16,-1,1,8
+dc-tidal-basin,2021-03-15,1,florets_visible,HRRR + GEFS,2021-03-15,2021-03-24,2021-03-31,2021-03-16,8,1,16
+dc-tidal-basin,2021-03-15,1,florets_visible,Chill + heat,2021-03-17,2021-03-24,2021-03-30,2021-03-16,8,0,13
+dc-tidal-basin,2021-03-15,1,florets_visible,Historic weather,2021-03-15,2021-03-22,2021-03-30,2021-03-16,6,1,15
+dc-tidal-basin,2021-03-15,1,florets_visible,HRRR + analogs,2021-03-15,2021-03-24,2021-03-31,2021-03-16,8,1,16
+dc-tidal-basin,2021-03-15,1,florets_visible,Observed days 1–2,2021-03-15,2021-03-24,2021-03-31,2021-03-16,8,1,16
+dc-tidal-basin,2021-03-15,1,florets_visible,Observed after day 7,2021-03-15,2021-03-23,2021-03-26,2021-03-16,7,1,11
+dc-tidal-basin,2021-03-15,1,florets_visible,Observed future weather,2021-03-15,2021-03-23,2021-03-25,2021-03-16,7,1,10
+dc-tidal-basin,2021-03-15,1,florets_visible,Legacy HRRR,2021-03-15,2021-03-18,2021-03-27,2021-03-16,2,1,12
+dc-tidal-basin,2021-03-15,7,extension_of_florets,Calendar,2021-03-15,2021-03-18,2021-03-31,2021-03-22,-4,1,16
+dc-tidal-basin,2021-03-15,7,extension_of_florets,HRRR + GEFS,2021-03-23,2021-03-29,2021-04-04,2021-03-22,7,0,12
+dc-tidal-basin,2021-03-15,7,extension_of_florets,Chill + heat,2021-03-23,2021-03-28,2021-04-03,2021-03-22,6,0,11
+dc-tidal-basin,2021-03-15,7,extension_of_florets,Historic weather,2021-03-17,2021-03-27,2021-04-03,2021-03-22,5,1,17
+dc-tidal-basin,2021-03-15,7,extension_of_florets,HRRR + analogs,2021-03-20,2021-03-28,2021-04-04,2021-03-22,6,1,15
+dc-tidal-basin,2021-03-15,7,extension_of_florets,Observed days 1–2,2021-03-22,2021-03-29,2021-04-04,2021-03-22,7,1,13
+dc-tidal-basin,2021-03-15,7,extension_of_florets,Observed after day 7,2021-03-23,2021-03-25,2021-03-27,2021-03-22,3,0,4
+dc-tidal-basin,2021-03-15,7,extension_of_florets,Observed future weather,2021-03-22,2021-03-25,2021-03-27,2021-03-22,3,1,5
+dc-tidal-basin,2021-03-15,7,extension_of_florets,Legacy HRRR,2021-03-17,2021-03-25,2021-03-31,2021-03-22,3,1,14
+dc-tidal-basin,2021-03-15,9,peduncle_elongation,Calendar,2021-03-15,2021-03-23,2021-04-04,2021-03-24,-1,1,20
+dc-tidal-basin,2021-03-15,9,peduncle_elongation,HRRR + GEFS,2021-03-26,2021-04-01,2021-04-07,2021-03-24,8,0,12
+dc-tidal-basin,2021-03-15,9,peduncle_elongation,Chill + heat,2021-03-27,2021-03-31,2021-04-06,2021-03-24,7,0,10
+dc-tidal-basin,2021-03-15,9,peduncle_elongation,Historic weather,2021-03-21,2021-03-30,2021-04-07,2021-03-24,6,1,17
+dc-tidal-basin,2021-03-15,9,peduncle_elongation,HRRR + analogs,2021-03-23,2021-03-31,2021-04-07,2021-03-24,7,1,15
+dc-tidal-basin,2021-03-15,9,peduncle_elongation,Observed days 1–2,2021-03-26,2021-03-31,2021-04-07,2021-03-24,7,0,12
+dc-tidal-basin,2021-03-15,9,peduncle_elongation,Observed after day 7,2021-03-25,2021-03-27,2021-03-29,2021-03-24,3,0,4
+dc-tidal-basin,2021-03-15,9,peduncle_elongation,Observed future weather,2021-03-24,2021-03-26,2021-03-28,2021-03-24,2,1,4
+dc-tidal-basin,2021-03-15,9,peduncle_elongation,Legacy HRRR,2021-03-21,2021-03-28,2021-04-03,2021-03-24,4,1,13
+dc-tidal-basin,2021-03-15,11,puffy_white,Calendar,2021-03-16,2021-03-27,2021-04-07,2021-03-26,1,1,22
+dc-tidal-basin,2021-03-15,11,puffy_white,HRRR + GEFS,2021-03-28,2021-04-03,2021-04-10,2021-03-26,8,0,13
+dc-tidal-basin,2021-03-15,11,puffy_white,Chill + heat,2021-03-29,2021-04-03,2021-04-09,2021-03-26,8,0,11
+dc-tidal-basin,2021-03-15,11,puffy_white,Historic weather,2021-03-24,2021-04-02,2021-04-09,2021-03-26,7,1,16
+dc-tidal-basin,2021-03-15,11,puffy_white,HRRR + analogs,2021-03-26,2021-04-03,2021-04-10,2021-03-26,8,1,15
+dc-tidal-basin,2021-03-15,11,puffy_white,Observed days 1–2,2021-03-28,2021-04-03,2021-04-09,2021-03-26,8,0,12
+dc-tidal-basin,2021-03-15,11,puffy_white,Observed after day 7,2021-03-26,2021-03-28,2021-03-31,2021-03-26,2,1,5
+dc-tidal-basin,2021-03-15,11,puffy_white,Observed future weather,2021-03-26,2021-03-28,2021-03-31,2021-03-26,2,1,5
+dc-tidal-basin,2021-03-15,11,puffy_white,Legacy HRRR,2021-03-24,2021-03-31,2021-04-07,2021-03-26,5,1,14
+dc-tidal-basin,2021-03-15,13,peak_bloom,Calendar,2021-03-20,2021-03-31,2021-04-10,2021-03-28,3,1,21
+dc-tidal-basin,2021-03-15,13,peak_bloom,HRRR + GEFS,2021-04-01,2021-04-07,2021-04-13,2021-03-28,10,0,12
+dc-tidal-basin,2021-03-15,13,peak_bloom,Chill + heat,2021-04-01,2021-04-07,2021-04-12,2021-03-28,10,0,11
+dc-tidal-basin,2021-03-15,13,peak_bloom,Historic weather,2021-03-28,2021-04-05,2021-04-13,2021-03-28,8,1,16
+dc-tidal-basin,2021-03-15,13,peak_bloom,HRRR + analogs,2021-03-30,2021-04-07,2021-04-13,2021-03-28,10,0,14
+dc-tidal-basin,2021-03-15,13,peak_bloom,Observed days 1–2,2021-04-01,2021-04-07,2021-04-13,2021-03-28,10,0,12
+dc-tidal-basin,2021-03-15,13,peak_bloom,Observed after day 7,2021-03-28,2021-04-01,2021-04-06,2021-03-28,4,1,9
+dc-tidal-basin,2021-03-15,13,peak_bloom,Observed future weather,2021-03-28,2021-03-31,2021-04-06,2021-03-28,3,1,9
+dc-tidal-basin,2021-03-15,13,peak_bloom,Legacy HRRR,2021-03-28,2021-04-04,2021-04-11,2021-03-28,7,1,14
+dc-tidal-basin,2022-03-01,2,green_buds,Calendar,2022-03-01,2022-03-05,2022-03-16,2022-03-03,2,1,15
+dc-tidal-basin,2022-03-01,2,green_buds,HRRR + GEFS,2022-03-01,2022-03-01,2022-03-05,2022-03-03,-2,1,4
+dc-tidal-basin,2022-03-01,2,green_buds,Chill + heat,2022-03-01,2022-03-01,2022-03-09,2022-03-03,-2,1,8
+dc-tidal-basin,2022-03-01,2,green_buds,Historic weather,2022-03-01,2022-03-01,2022-03-08,2022-03-03,-2,1,7
+dc-tidal-basin,2022-03-01,2,green_buds,HRRR + analogs,2022-03-01,2022-03-01,2022-03-04,2022-03-03,-2,1,3
+dc-tidal-basin,2022-03-01,2,green_buds,Observed days 1–2,2022-03-01,2022-03-01,2022-03-06,2022-03-03,-2,1,5
+dc-tidal-basin,2022-03-01,2,green_buds,Observed after day 7,2022-03-01,2022-03-01,2022-03-05,2022-03-03,-2,1,4
+dc-tidal-basin,2022-03-01,2,green_buds,Observed future weather,2022-03-01,2022-03-01,2022-03-05,2022-03-03,-2,1,4
+dc-tidal-basin,2022-03-01,2,green_buds,Legacy HRRR,2022-03-01,2022-03-01,2022-03-07,2022-03-03,-2,1,6
+dc-tidal-basin,2022-03-01,6,florets_visible,Calendar,2022-03-08,2022-03-15,2022-03-23,2022-03-07,8,0,15
+dc-tidal-basin,2022-03-01,6,florets_visible,HRRR + GEFS,2022-03-01,2022-03-07,2022-03-15,2022-03-07,0,1,14
+dc-tidal-basin,2022-03-01,6,florets_visible,Chill + heat,2022-03-02,2022-03-08,2022-03-20,2022-03-07,1,1,18
+dc-tidal-basin,2022-03-01,6,florets_visible,Historic weather,2022-03-01,2022-03-10,2022-03-23,2022-03-07,3,1,22
+dc-tidal-basin,2022-03-01,6,florets_visible,HRRR + analogs,2022-03-01,2022-03-08,2022-03-21,2022-03-07,1,1,20
+dc-tidal-basin,2022-03-01,6,florets_visible,Observed days 1–2,2022-03-01,2022-03-07,2022-03-15,2022-03-07,0,1,14
+dc-tidal-basin,2022-03-01,6,florets_visible,Observed after day 7,2022-03-01,2022-03-07,2022-03-15,2022-03-07,0,1,14
+dc-tidal-basin,2022-03-01,6,florets_visible,Observed future weather,2022-03-01,2022-03-06,2022-03-11,2022-03-07,-1,1,10
+dc-tidal-basin,2022-03-01,6,florets_visible,Legacy HRRR,2022-03-01,2022-03-10,2022-03-22,2022-03-07,3,1,21
+dc-tidal-basin,2022-03-01,13,extension_of_florets,Calendar,2022-03-12,2022-03-21,2022-03-31,2022-03-14,7,1,19
+dc-tidal-basin,2022-03-01,13,extension_of_florets,HRRR + GEFS,2022-03-06,2022-03-10,2022-03-23,2022-03-14,-4,1,17
+dc-tidal-basin,2022-03-01,13,extension_of_florets,Chill + heat,2022-03-07,2022-03-14,2022-03-27,2022-03-14,0,1,20
+dc-tidal-basin,2022-03-01,13,extension_of_florets,Historic weather,2022-03-06,2022-03-15,2022-03-29,2022-03-14,1,1,23
+dc-tidal-basin,2022-03-01,13,extension_of_florets,HRRR + analogs,2022-03-05,2022-03-14,2022-03-28,2022-03-14,0,1,23
+dc-tidal-basin,2022-03-01,13,extension_of_florets,Observed days 1–2,2022-03-06,2022-03-10,2022-03-24,2022-03-14,-4,1,18
+dc-tidal-basin,2022-03-01,13,extension_of_florets,Observed after day 7,2022-03-06,2022-03-11,2022-03-17,2022-03-14,-3,1,11
+dc-tidal-basin,2022-03-01,13,extension_of_florets,Observed future weather,2022-03-06,2022-03-08,2022-03-17,2022-03-14,-6,1,11
+dc-tidal-basin,2022-03-01,13,extension_of_florets,Legacy HRRR,2022-03-07,2022-03-15,2022-03-29,2022-03-14,1,1,22
+dc-tidal-basin,2022-03-01,16,peduncle_elongation,Calendar,2022-03-14,2022-03-23,2022-04-04,2022-03-17,6,1,21
+dc-tidal-basin,2022-03-01,16,peduncle_elongation,HRRR + GEFS,2022-03-07,2022-03-14,2022-03-29,2022-03-17,-3,1,22
+dc-tidal-basin,2022-03-01,16,peduncle_elongation,Chill + heat,2022-03-10,2022-03-17,2022-03-31,2022-03-17,0,1,21
+dc-tidal-basin,2022-03-01,16,peduncle_elongation,Historic weather,2022-03-09,2022-03-19,2022-04-01,2022-03-17,2,1,23
+dc-tidal-basin,2022-03-01,16,peduncle_elongation,HRRR + analogs,2022-03-09,2022-03-18,2022-03-31,2022-03-17,1,1,22
+dc-tidal-basin,2022-03-01,16,peduncle_elongation,Observed days 1–2,2022-03-07,2022-03-15,2022-03-29,2022-03-17,-2,1,22
+dc-tidal-basin,2022-03-01,16,peduncle_elongation,Observed after day 7,2022-03-07,2022-03-16,2022-03-19,2022-03-17,-1,1,12
+dc-tidal-basin,2022-03-01,16,peduncle_elongation,Observed future weather,2022-03-07,2022-03-15,2022-03-19,2022-03-17,-2,1,12
+dc-tidal-basin,2022-03-01,16,peduncle_elongation,Legacy HRRR,2022-03-10,2022-03-20,2022-04-01,2022-03-17,3,1,22
+dc-tidal-basin,2022-03-01,18,puffy_white,Calendar,2022-03-16,2022-03-27,2022-04-07,2022-03-19,8,1,22
+dc-tidal-basin,2022-03-01,18,puffy_white,HRRR + GEFS,2022-03-09,2022-03-20,2022-04-01,2022-03-19,1,1,23
+dc-tidal-basin,2022-03-01,18,puffy_white,Chill + heat,2022-03-13,2022-03-23,2022-04-02,2022-03-19,4,1,20
+dc-tidal-basin,2022-03-01,18,puffy_white,Historic weather,2022-03-12,2022-03-25,2022-04-05,2022-03-19,6,1,24
+dc-tidal-basin,2022-03-01,18,puffy_white,HRRR + analogs,2022-03-12,2022-03-24,2022-04-04,2022-03-19,5,1,23
+dc-tidal-basin,2022-03-01,18,puffy_white,Observed days 1–2,2022-03-10,2022-03-20,2022-04-01,2022-03-19,1,1,22
+dc-tidal-basin,2022-03-01,18,puffy_white,Observed after day 7,2022-03-11,2022-03-18,2022-03-21,2022-03-19,-1,1,10
+dc-tidal-basin,2022-03-01,18,puffy_white,Observed future weather,2022-03-08,2022-03-18,2022-03-21,2022-03-19,-1,1,13
+dc-tidal-basin,2022-03-01,18,puffy_white,Legacy HRRR,2022-03-13,2022-03-25,2022-04-04,2022-03-19,6,1,22
+dc-tidal-basin,2022-03-01,20,peak_bloom,Calendar,2022-03-20,2022-03-31,2022-04-10,2022-03-21,10,1,21
+dc-tidal-basin,2022-03-01,20,peak_bloom,HRRR + GEFS,2022-03-16,2022-03-26,2022-04-06,2022-03-21,5,1,21
+dc-tidal-basin,2022-03-01,20,peak_bloom,Chill + heat,2022-03-18,2022-03-29,2022-04-08,2022-03-21,8,1,21
+dc-tidal-basin,2022-03-01,20,peak_bloom,Historic weather,2022-03-19,2022-03-30,2022-04-09,2022-03-21,9,1,21
+dc-tidal-basin,2022-03-01,20,peak_bloom,HRRR + analogs,2022-03-18,2022-03-29,2022-04-08,2022-03-21,8,1,21
+dc-tidal-basin,2022-03-01,20,peak_bloom,Observed days 1–2,2022-03-16,2022-03-27,2022-04-07,2022-03-21,6,1,22
+dc-tidal-basin,2022-03-01,20,peak_bloom,Observed after day 7,2022-03-18,2022-03-20,2022-03-26,2022-03-21,-1,1,8
+dc-tidal-basin,2022-03-01,20,peak_bloom,Observed future weather,2022-03-17,2022-03-19,2022-03-25,2022-03-21,-2,1,8
+dc-tidal-basin,2022-03-01,20,peak_bloom,Legacy HRRR,2022-03-19,2022-03-30,2022-04-09,2022-03-21,9,1,21
+dc-tidal-basin,2022-03-15,2,peduncle_elongation,Calendar,2022-03-15,2022-03-23,2022-04-04,2022-03-17,6,1,20
+dc-tidal-basin,2022-03-15,2,peduncle_elongation,HRRR + GEFS,2022-03-15,2022-03-17,2022-03-18,2022-03-17,0,1,3
+dc-tidal-basin,2022-03-15,2,peduncle_elongation,Chill + heat,2022-03-15,2022-03-17,2022-03-18,2022-03-17,0,1,3
+dc-tidal-basin,2022-03-15,2,peduncle_elongation,Historic weather,2022-03-16,2022-03-20,2022-03-27,2022-03-17,3,1,11
+dc-tidal-basin,2022-03-15,2,peduncle_elongation,HRRR + analogs,2022-03-15,2022-03-17,2022-03-22,2022-03-17,0,1,7
+dc-tidal-basin,2022-03-15,2,peduncle_elongation,Observed days 1–2,2022-03-15,2022-03-16,2022-03-18,2022-03-17,-1,1,3
+dc-tidal-basin,2022-03-15,2,peduncle_elongation,Observed after day 7,2022-03-15,2022-03-17,2022-03-18,2022-03-17,0,1,3
+dc-tidal-basin,2022-03-15,2,peduncle_elongation,Observed future weather,2022-03-15,2022-03-16,2022-03-18,2022-03-17,-1,1,3
+dc-tidal-basin,2022-03-15,2,peduncle_elongation,Legacy HRRR,2022-03-15,2022-03-19,2022-03-26,2022-03-17,2,1,11
+dc-tidal-basin,2022-03-15,4,puffy_white,Calendar,2022-03-16,2022-03-27,2022-04-07,2022-03-19,8,1,22
+dc-tidal-basin,2022-03-15,4,puffy_white,HRRR + GEFS,2022-03-17,2022-03-19,2022-03-20,2022-03-19,0,1,3
+dc-tidal-basin,2022-03-15,4,puffy_white,Chill + heat,2022-03-18,2022-03-19,2022-03-21,2022-03-19,0,1,3
+dc-tidal-basin,2022-03-15,4,puffy_white,Historic weather,2022-03-18,2022-03-25,2022-03-31,2022-03-19,6,1,13
+dc-tidal-basin,2022-03-15,4,puffy_white,HRRR + analogs,2022-03-17,2022-03-23,2022-03-29,2022-03-19,4,1,12
+dc-tidal-basin,2022-03-15,4,puffy_white,Observed days 1–2,2022-03-17,2022-03-19,2022-03-20,2022-03-19,0,1,3
+dc-tidal-basin,2022-03-15,4,puffy_white,Observed after day 7,2022-03-17,2022-03-19,2022-03-20,2022-03-19,0,1,3
+dc-tidal-basin,2022-03-15,4,puffy_white,Observed future weather,2022-03-17,2022-03-19,2022-03-19,2022-03-19,0,1,2
+dc-tidal-basin,2022-03-15,4,puffy_white,Legacy HRRR,2022-03-18,2022-03-24,2022-03-30,2022-03-19,5,1,12
+dc-tidal-basin,2022-03-15,6,peak_bloom,Calendar,2022-03-20,2022-03-31,2022-04-10,2022-03-21,10,1,21
+dc-tidal-basin,2022-03-15,6,peak_bloom,HRRR + GEFS,2022-03-20,2022-03-22,2022-03-29,2022-03-21,1,1,9
+dc-tidal-basin,2022-03-15,6,peak_bloom,Chill + heat,2022-03-20,2022-03-23,2022-03-29,2022-03-21,2,1,9
+dc-tidal-basin,2022-03-15,6,peak_bloom,Historic weather,2022-03-22,2022-03-30,2022-04-06,2022-03-21,9,0,15
+dc-tidal-basin,2022-03-15,6,peak_bloom,HRRR + analogs,2022-03-22,2022-03-28,2022-04-04,2022-03-21,7,0,13
+dc-tidal-basin,2022-03-15,6,peak_bloom,Observed days 1–2,2022-03-19,2022-03-22,2022-03-29,2022-03-21,1,1,10
+dc-tidal-basin,2022-03-15,6,peak_bloom,Observed after day 7,2022-03-20,2022-03-22,2022-03-25,2022-03-21,1,1,5
+dc-tidal-basin,2022-03-15,6,peak_bloom,Observed future weather,2022-03-19,2022-03-21,2022-03-24,2022-03-21,0,1,5
+dc-tidal-basin,2022-03-15,6,peak_bloom,Legacy HRRR,2022-03-22,2022-03-29,2022-04-05,2022-03-21,8,0,14
+dc-tidal-basin,2023-03-01,0,florets_visible,Calendar,2023-03-07,2023-03-13,2023-03-23,2023-03-01,12,0,16
+dc-tidal-basin,2023-03-01,0,florets_visible,HRRR + GEFS,2023-03-01,2023-03-06,2023-03-14,2023-03-01,5,1,13
+dc-tidal-basin,2023-03-01,0,florets_visible,Chill + heat,2023-03-01,2023-03-06,2023-03-13,2023-03-01,5,1,12
+dc-tidal-basin,2023-03-01,0,florets_visible,Historic weather,2023-03-01,2023-03-09,2023-03-20,2023-03-01,8,1,19
+dc-tidal-basin,2023-03-01,0,florets_visible,HRRR + analogs,2023-03-01,2023-03-06,2023-03-17,2023-03-01,5,1,16
+dc-tidal-basin,2023-03-01,0,florets_visible,Observed days 1–2,2023-03-01,2023-03-05,2023-03-14,2023-03-01,4,1,13
+dc-tidal-basin,2023-03-01,0,florets_visible,Observed after day 7,2023-03-01,2023-03-06,2023-03-17,2023-03-01,5,1,16
+dc-tidal-basin,2023-03-01,0,florets_visible,Observed future weather,2023-03-01,2023-03-04,2023-03-11,2023-03-01,3,1,10
+dc-tidal-basin,2023-03-01,0,florets_visible,Legacy HRRR,2023-03-01,2023-03-07,2023-03-16,2023-03-01,6,1,15
+dc-tidal-basin,2023-03-01,6,extension_of_florets,Calendar,2023-03-12,2023-03-18,2023-03-31,2023-03-07,11,0,19
+dc-tidal-basin,2023-03-01,6,extension_of_florets,HRRR + GEFS,2023-03-04,2023-03-11,2023-03-22,2023-03-07,4,1,18
+dc-tidal-basin,2023-03-01,6,extension_of_florets,Chill + heat,2023-03-06,2023-03-11,2023-03-20,2023-03-07,4,1,14
+dc-tidal-basin,2023-03-01,6,extension_of_florets,Historic weather,2023-03-05,2023-03-14,2023-03-27,2023-03-07,7,1,22
+dc-tidal-basin,2023-03-01,6,extension_of_florets,HRRR + analogs,2023-03-04,2023-03-12,2023-03-24,2023-03-07,5,1,20
+dc-tidal-basin,2023-03-01,6,extension_of_florets,Observed days 1–2,2023-03-04,2023-03-11,2023-03-22,2023-03-07,4,1,18
+dc-tidal-basin,2023-03-01,6,extension_of_florets,Observed after day 7,2023-03-04,2023-03-16,2023-03-22,2023-03-07,9,1,18
+dc-tidal-basin,2023-03-01,6,extension_of_florets,Observed future weather,2023-03-04,2023-03-10,2023-03-21,2023-03-07,3,1,17
+dc-tidal-basin,2023-03-01,6,extension_of_florets,Legacy HRRR,2023-03-06,2023-03-13,2023-03-26,2023-03-07,6,1,20
+dc-tidal-basin,2023-03-01,10,peduncle_elongation,Calendar,2023-03-14,2023-03-23,2023-04-04,2023-03-11,12,0,21
+dc-tidal-basin,2023-03-01,10,peduncle_elongation,HRRR + GEFS,2023-03-09,2023-03-15,2023-03-28,2023-03-11,4,1,19
+dc-tidal-basin,2023-03-01,10,peduncle_elongation,Chill + heat,2023-03-10,2023-03-15,2023-03-25,2023-03-11,4,1,15
+dc-tidal-basin,2023-03-01,10,peduncle_elongation,Historic weather,2023-03-09,2023-03-18,2023-03-31,2023-03-11,7,1,22
+dc-tidal-basin,2023-03-01,10,peduncle_elongation,HRRR + analogs,2023-03-09,2023-03-16,2023-03-29,2023-03-11,5,1,20
+dc-tidal-basin,2023-03-01,10,peduncle_elongation,Observed days 1–2,2023-03-09,2023-03-15,2023-03-27,2023-03-11,4,1,18
+dc-tidal-basin,2023-03-01,10,peduncle_elongation,Observed after day 7,2023-03-10,2023-03-21,2023-03-24,2023-03-11,10,1,14
+dc-tidal-basin,2023-03-01,10,peduncle_elongation,Observed future weather,2023-03-09,2023-03-18,2023-03-23,2023-03-11,7,1,14
+dc-tidal-basin,2023-03-01,10,peduncle_elongation,Legacy HRRR,2023-03-10,2023-03-17,2023-03-29,2023-03-11,6,1,19
+dc-tidal-basin,2023-03-01,17,puffy_white,Calendar,2023-03-16,2023-03-26,2023-04-07,2023-03-18,8,1,22
+dc-tidal-basin,2023-03-01,17,puffy_white,HRRR + GEFS,2023-03-12,2023-03-20,2023-03-31,2023-03-18,2,1,19
+dc-tidal-basin,2023-03-01,17,puffy_white,Chill + heat,2023-03-13,2023-03-19,2023-03-29,2023-03-18,1,1,16
+dc-tidal-basin,2023-03-01,17,puffy_white,Historic weather,2023-03-13,2023-03-23,2023-04-02,2023-03-18,5,1,20
+dc-tidal-basin,2023-03-01,17,puffy_white,HRRR + analogs,2023-03-13,2023-03-21,2023-04-01,2023-03-18,3,1,19
+dc-tidal-basin,2023-03-01,17,puffy_white,Observed days 1–2,2023-03-11,2023-03-19,2023-03-30,2023-03-18,1,1,19
+dc-tidal-basin,2023-03-01,17,puffy_white,Observed after day 7,2023-03-18,2023-03-23,2023-03-26,2023-03-18,5,1,8
+dc-tidal-basin,2023-03-01,17,puffy_white,Observed future weather,2023-03-17,2023-03-23,2023-03-25,2023-03-18,5,1,8
+dc-tidal-basin,2023-03-01,17,puffy_white,Legacy HRRR,2023-03-13,2023-03-22,2023-04-01,2023-03-18,4,1,19
+dc-tidal-basin,2023-03-01,22,peak_bloom,Calendar,2023-03-20,2023-03-31,2023-04-10,2023-03-23,8,1,21
+dc-tidal-basin,2023-03-01,22,peak_bloom,HRRR + GEFS,2023-03-16,2023-03-26,2023-04-06,2023-03-23,3,1,21
+dc-tidal-basin,2023-03-01,22,peak_bloom,Chill + heat,2023-03-17,2023-03-26,2023-04-04,2023-03-23,3,1,18
+dc-tidal-basin,2023-03-01,22,peak_bloom,Historic weather,2023-03-17,2023-03-29,2023-04-08,2023-03-23,6,1,22
+dc-tidal-basin,2023-03-01,22,peak_bloom,HRRR + analogs,2023-03-16,2023-03-28,2023-04-07,2023-03-23,5,1,22
+dc-tidal-basin,2023-03-01,22,peak_bloom,Observed days 1–2,2023-03-16,2023-03-26,2023-04-05,2023-03-23,3,1,20
+dc-tidal-basin,2023-03-01,22,peak_bloom,Observed after day 7,2023-03-23,2023-03-26,2023-03-31,2023-03-23,3,1,8
+dc-tidal-basin,2023-03-01,22,peak_bloom,Observed future weather,2023-03-23,2023-03-26,2023-03-30,2023-03-23,3,1,7
+dc-tidal-basin,2023-03-01,22,peak_bloom,Legacy HRRR,2023-03-17,2023-03-28,2023-04-06,2023-03-23,5,1,20
+dc-tidal-basin,2023-03-15,3,puffy_white,Calendar,2023-03-16,2023-03-26,2023-04-07,2023-03-18,8,1,22
+dc-tidal-basin,2023-03-15,3,puffy_white,HRRR + GEFS,2023-03-15,2023-03-17,2023-03-24,2023-03-18,-1,1,9
+dc-tidal-basin,2023-03-15,3,puffy_white,Chill + heat,2023-03-15,2023-03-17,2023-03-21,2023-03-18,-1,1,6
+dc-tidal-basin,2023-03-15,3,puffy_white,Historic weather,2023-03-15,2023-03-16,2023-03-26,2023-03-18,-2,1,11
+dc-tidal-basin,2023-03-15,3,puffy_white,HRRR + analogs,2023-03-15,2023-03-17,2023-03-25,2023-03-18,-1,1,10
+dc-tidal-basin,2023-03-15,3,puffy_white,Observed days 1–2,2023-03-15,2023-03-17,2023-03-24,2023-03-18,-1,1,9
+dc-tidal-basin,2023-03-15,3,puffy_white,Observed after day 7,2023-03-15,2023-03-17,2023-03-22,2023-03-18,-1,1,7
+dc-tidal-basin,2023-03-15,3,puffy_white,Observed future weather,2023-03-15,2023-03-17,2023-03-22,2023-03-18,-1,1,7
+dc-tidal-basin,2023-03-15,3,puffy_white,Legacy HRRR,2023-03-17,2023-03-20,2023-03-27,2023-03-18,2,1,10
+dc-tidal-basin,2023-03-15,8,peak_bloom,Calendar,2023-03-20,2023-03-31,2023-04-10,2023-03-23,8,1,21
+dc-tidal-basin,2023-03-15,8,peak_bloom,HRRR + GEFS,2023-03-18,2023-03-26,2023-04-01,2023-03-23,3,1,14
+dc-tidal-basin,2023-03-15,8,peak_bloom,Chill + heat,2023-03-18,2023-03-25,2023-03-30,2023-03-23,2,1,12
+dc-tidal-basin,2023-03-15,8,peak_bloom,Historic weather,2023-03-16,2023-03-24,2023-03-31,2023-03-23,1,1,15
+dc-tidal-basin,2023-03-15,8,peak_bloom,HRRR + analogs,2023-03-18,2023-03-25,2023-03-31,2023-03-23,2,1,13
+dc-tidal-basin,2023-03-15,8,peak_bloom,Observed days 1–2,2023-03-18,2023-03-26,2023-03-31,2023-03-23,3,1,13
+dc-tidal-basin,2023-03-15,8,peak_bloom,Observed after day 7,2023-03-18,2023-03-23,2023-03-26,2023-03-23,0,1,8
+dc-tidal-basin,2023-03-15,8,peak_bloom,Observed future weather,2023-03-17,2023-03-23,2023-03-25,2023-03-23,0,1,8
+dc-tidal-basin,2023-03-15,8,peak_bloom,Legacy HRRR,2023-03-20,2023-03-27,2023-04-01,2023-03-23,4,1,12
+dc-tidal-basin,2024-03-01,1,green_buds,Calendar,2024-03-01,2024-03-04,2024-03-16,2024-03-02,2,1,15
+dc-tidal-basin,2024-03-01,1,green_buds,HRRR + GEFS,2024-03-01,2024-03-03,2024-03-06,2024-03-02,1,1,5
+dc-tidal-basin,2024-03-01,1,green_buds,Chill + heat,2024-03-01,2024-03-01,2024-03-03,2024-03-02,-1,1,2
+dc-tidal-basin,2024-03-01,1,green_buds,Historic weather,2024-03-01,2024-03-06,2024-03-15,2024-03-02,4,1,14
+dc-tidal-basin,2024-03-01,1,green_buds,HRRR + analogs,2024-03-01,2024-03-05,2024-03-15,2024-03-02,3,1,14
+dc-tidal-basin,2024-03-01,1,green_buds,Observed days 1–2,2024-03-01,2024-03-03,2024-03-06,2024-03-02,1,1,5
+dc-tidal-basin,2024-03-01,1,green_buds,Observed after day 7,2024-03-01,2024-03-03,2024-03-06,2024-03-02,1,1,5
+dc-tidal-basin,2024-03-01,1,green_buds,Observed future weather,2024-03-01,2024-03-03,2024-03-07,2024-03-02,1,1,6
+dc-tidal-basin,2024-03-01,1,green_buds,Legacy HRRR,2024-03-01,2024-03-01,2024-03-12,2024-03-02,-1,1,11
+dc-tidal-basin,2024-03-01,4,florets_visible,Calendar,2024-03-03,2024-03-13,2024-03-23,2024-03-05,8,1,20
+dc-tidal-basin,2024-03-01,4,florets_visible,HRRR + GEFS,2024-03-04,2024-03-07,2024-03-16,2024-03-05,2,1,12
+dc-tidal-basin,2024-03-01,4,florets_visible,Chill + heat,2024-03-01,2024-03-03,2024-03-08,2024-03-05,-2,1,7
+dc-tidal-basin,2024-03-01,4,florets_visible,Historic weather,2024-03-06,2024-03-15,2024-03-29,2024-03-05,10,0,23
+dc-tidal-basin,2024-03-01,4,florets_visible,HRRR + analogs,2024-03-06,2024-03-15,2024-03-28,2024-03-05,10,0,22
+dc-tidal-basin,2024-03-01,4,florets_visible,Observed days 1–2,2024-03-04,2024-03-07,2024-03-16,2024-03-05,2,1,12
+dc-tidal-basin,2024-03-01,4,florets_visible,Observed after day 7,2024-03-04,2024-03-07,2024-03-12,2024-03-05,2,1,8
+dc-tidal-basin,2024-03-01,4,florets_visible,Observed future weather,2024-03-04,2024-03-08,2024-03-13,2024-03-05,3,1,9
+dc-tidal-basin,2024-03-01,4,florets_visible,Legacy HRRR,2024-03-03,2024-03-13,2024-03-25,2024-03-05,8,1,22
+dc-tidal-basin,2024-03-01,7,extension_of_florets,Calendar,2024-03-09,2024-03-18,2024-03-31,2024-03-08,10,0,22
+dc-tidal-basin,2024-03-01,7,extension_of_florets,HRRR + GEFS,2024-03-06,2024-03-12,2024-03-23,2024-03-08,4,1,17
+dc-tidal-basin,2024-03-01,7,extension_of_florets,Chill + heat,2024-03-01,2024-03-05,2024-03-14,2024-03-08,-3,1,13
+dc-tidal-basin,2024-03-01,7,extension_of_florets,Historic weather,2024-03-10,2024-03-20,2024-04-01,2024-03-08,12,0,22
+dc-tidal-basin,2024-03-01,7,extension_of_florets,HRRR + analogs,2024-03-10,2024-03-20,2024-03-31,2024-03-08,12,0,21
+dc-tidal-basin,2024-03-01,7,extension_of_florets,Observed days 1–2,2024-03-06,2024-03-12,2024-03-23,2024-03-08,4,1,17
+dc-tidal-basin,2024-03-01,7,extension_of_florets,Observed after day 7,2024-03-06,2024-03-11,2024-03-14,2024-03-08,3,1,8
+dc-tidal-basin,2024-03-01,7,extension_of_florets,Observed future weather,2024-03-07,2024-03-12,2024-03-15,2024-03-08,4,1,8
+dc-tidal-basin,2024-03-01,7,extension_of_florets,Legacy HRRR,2024-03-09,2024-03-18,2024-03-30,2024-03-08,10,0,21
+dc-tidal-basin,2024-03-01,11,peduncle_elongation,Calendar,2024-03-12,2024-03-23,2024-04-04,2024-03-12,11,1,23
+dc-tidal-basin,2024-03-01,11,peduncle_elongation,HRRR + GEFS,2024-03-08,2024-03-16,2024-03-28,2024-03-12,4,1,20
+dc-tidal-basin,2024-03-01,11,peduncle_elongation,Chill + heat,2024-03-04,2024-03-07,2024-03-19,2024-03-12,-5,1,15
+dc-tidal-basin,2024-03-01,11,peduncle_elongation,Historic weather,2024-03-13,2024-03-25,2024-04-04,2024-03-12,13,0,22
+dc-tidal-basin,2024-03-01,11,peduncle_elongation,HRRR + analogs,2024-03-14,2024-03-25,2024-04-03,2024-03-12,13,0,20
+dc-tidal-basin,2024-03-01,11,peduncle_elongation,Observed days 1–2,2024-03-08,2024-03-17,2024-03-29,2024-03-12,5,1,21
+dc-tidal-basin,2024-03-01,11,peduncle_elongation,Observed after day 7,2024-03-08,2024-03-13,2024-03-16,2024-03-12,1,1,8
+dc-tidal-basin,2024-03-01,11,peduncle_elongation,Observed future weather,2024-03-09,2024-03-14,2024-03-17,2024-03-12,2,1,8
+dc-tidal-basin,2024-03-01,11,peduncle_elongation,Legacy HRRR,2024-03-13,2024-03-22,2024-04-02,2024-03-12,10,0,20
+dc-tidal-basin,2024-03-01,14,puffy_white,Calendar,2024-03-16,2024-03-26,2024-04-07,2024-03-15,11,0,22
+dc-tidal-basin,2024-03-01,14,puffy_white,HRRR + GEFS,2024-03-10,2024-03-22,2024-04-01,2024-03-15,7,1,22
+dc-tidal-basin,2024-03-01,14,puffy_white,Chill + heat,2024-03-05,2024-03-12,2024-03-25,2024-03-15,-3,1,20
+dc-tidal-basin,2024-03-01,14,puffy_white,Historic weather,2024-03-16,2024-03-28,2024-04-07,2024-03-15,13,0,22
+dc-tidal-basin,2024-03-01,14,puffy_white,HRRR + analogs,2024-03-16,2024-03-28,2024-04-06,2024-03-15,13,0,21
+dc-tidal-basin,2024-03-01,14,puffy_white,Observed days 1–2,2024-03-11,2024-03-22,2024-04-01,2024-03-15,7,1,21
+dc-tidal-basin,2024-03-01,14,puffy_white,Observed after day 7,2024-03-11,2024-03-15,2024-03-18,2024-03-15,0,1,7
+dc-tidal-basin,2024-03-01,14,puffy_white,Observed future weather,2024-03-12,2024-03-15,2024-03-20,2024-03-15,0,1,8
+dc-tidal-basin,2024-03-01,14,puffy_white,Legacy HRRR,2024-03-15,2024-03-27,2024-04-05,2024-03-15,12,1,21
+dc-tidal-basin,2024-03-01,16,peak_bloom,Calendar,2024-03-20,2024-03-31,2024-04-10,2024-03-17,14,0,21
+dc-tidal-basin,2024-03-01,16,peak_bloom,HRRR + GEFS,2024-03-16,2024-03-27,2024-04-06,2024-03-17,10,1,21
+dc-tidal-basin,2024-03-01,16,peak_bloom,Chill + heat,2024-03-09,2024-03-18,2024-03-31,2024-03-17,1,1,22
+dc-tidal-basin,2024-03-01,16,peak_bloom,Historic weather,2024-03-21,2024-04-01,2024-04-10,2024-03-17,15,0,20
+dc-tidal-basin,2024-03-01,16,peak_bloom,HRRR + analogs,2024-03-21,2024-04-01,2024-04-10,2024-03-17,15,0,20
+dc-tidal-basin,2024-03-01,16,peak_bloom,Observed days 1–2,2024-03-17,2024-03-27,2024-04-06,2024-03-17,10,1,20
+dc-tidal-basin,2024-03-01,16,peak_bloom,Observed after day 7,2024-03-15,2024-03-17,2024-03-29,2024-03-17,0,1,14
+dc-tidal-basin,2024-03-01,16,peak_bloom,Observed future weather,2024-03-15,2024-03-20,2024-03-29,2024-03-17,3,1,14
+dc-tidal-basin,2024-03-01,16,peak_bloom,Legacy HRRR,2024-03-20,2024-03-31,2024-04-09,2024-03-17,14,0,20
+wa-uw-quad,2024-03-01,18,peak_bloom,External check,2024-03-22,2024-04-07,2024-04-26,2024-03-19,19,0,35
+dc-tidal-basin,2024-03-15,0,puffy_white,Calendar,2024-03-16,2024-03-26,2024-04-07,2024-03-15,11,0,22
+dc-tidal-basin,2024-03-15,0,puffy_white,HRRR + GEFS,2024-03-15,2024-03-15,2024-03-17,2024-03-15,0,1,2
+dc-tidal-basin,2024-03-15,0,puffy_white,Chill + heat,2024-03-15,2024-03-15,2024-03-17,2024-03-15,0,1,2
+dc-tidal-basin,2024-03-15,0,puffy_white,Historic weather,2024-03-15,2024-03-17,2024-03-25,2024-03-15,2,1,10
+dc-tidal-basin,2024-03-15,0,puffy_white,HRRR + analogs,2024-03-15,2024-03-15,2024-03-17,2024-03-15,0,1,2
+dc-tidal-basin,2024-03-15,0,puffy_white,Observed days 1–2,2024-03-15,2024-03-15,2024-03-17,2024-03-15,0,1,2
+dc-tidal-basin,2024-03-15,0,puffy_white,Observed after day 7,2024-03-15,2024-03-15,2024-03-17,2024-03-15,0,1,2
+dc-tidal-basin,2024-03-15,0,puffy_white,Observed future weather,2024-03-15,2024-03-15,2024-03-17,2024-03-15,0,1,2
+dc-tidal-basin,2024-03-15,0,puffy_white,Legacy HRRR,2024-03-15,2024-03-15,2024-03-15,2024-03-15,0,1,0
+dc-tidal-basin,2024-03-15,2,peak_bloom,Calendar,2024-03-20,2024-03-31,2024-04-10,2024-03-17,14,0,21
+dc-tidal-basin,2024-03-15,2,peak_bloom,HRRR + GEFS,2024-03-16,2024-03-21,2024-03-27,2024-03-17,4,1,11
+dc-tidal-basin,2024-03-15,2,peak_bloom,Chill + heat,2024-03-17,2024-03-21,2024-03-25,2024-03-17,4,1,8
+dc-tidal-basin,2024-03-15,2,peak_bloom,Historic weather,2024-03-17,2024-03-24,2024-03-31,2024-03-17,7,1,14
+dc-tidal-basin,2024-03-15,2,peak_bloom,HRRR + analogs,2024-03-16,2024-03-21,2024-03-29,2024-03-17,4,1,13
+dc-tidal-basin,2024-03-15,2,peak_bloom,Observed days 1–2,2024-03-16,2024-03-21,2024-03-27,2024-03-17,4,1,11
+dc-tidal-basin,2024-03-15,2,peak_bloom,Observed after day 7,2024-03-16,2024-03-21,2024-03-28,2024-03-17,4,1,12
+dc-tidal-basin,2024-03-15,2,peak_bloom,Observed future weather,2024-03-16,2024-03-20,2024-03-26,2024-03-17,3,1,10
+dc-tidal-basin,2024-03-15,2,peak_bloom,Legacy HRRR,2024-03-15,2024-03-18,2024-03-25,2024-03-17,1,1,10
+wa-uw-quad,2024-03-15,4,peak_bloom,External check,2024-03-18,2024-04-02,2024-04-21,2024-03-19,14,1,34
+dc-tidal-basin,2025-03-01,10,green_buds,Calendar,2025-03-01,2025-03-04,2025-03-16,2025-03-11,-7,1,15
+dc-tidal-basin,2025-03-01,10,green_buds,HRRR + GEFS,2025-03-01,2025-03-10,2025-03-19,2025-03-11,-1,1,18
+dc-tidal-basin,2025-03-01,10,green_buds,Chill + heat,2025-03-04,2025-03-11,2025-03-24,2025-03-11,0,1,20
+dc-tidal-basin,2025-03-01,10,green_buds,Historic weather,2025-03-01,2025-03-10,2025-03-20,2025-03-11,-1,1,19
+dc-tidal-basin,2025-03-01,10,green_buds,HRRR + analogs,2025-03-01,2025-03-11,2025-03-22,2025-03-11,0,1,21
+dc-tidal-basin,2025-03-01,10,green_buds,Observed days 1–2,2025-03-01,2025-03-09,2025-03-18,2025-03-11,-2,1,17
+dc-tidal-basin,2025-03-01,10,green_buds,Observed after day 7,2025-03-01,2025-03-10,2025-03-13,2025-03-11,-1,1,12
+dc-tidal-basin,2025-03-01,10,green_buds,Observed future weather,2025-03-01,2025-03-08,2025-03-12,2025-03-11,-3,1,11
+dc-tidal-basin,2025-03-01,10,green_buds,Legacy HRRR,2025-03-01,2025-03-04,2025-03-13,2025-03-11,-7,1,12
+dc-tidal-basin,2025-03-01,15,florets_visible,Calendar,2025-03-03,2025-03-13,2025-03-22,2025-03-16,-3,1,19
+dc-tidal-basin,2025-03-01,15,florets_visible,HRRR + GEFS,2025-03-10,2025-03-18,2025-03-29,2025-03-16,2,1,19
+dc-tidal-basin,2025-03-01,15,florets_visible,Chill + heat,2025-03-11,2025-03-20,2025-03-31,2025-03-16,4,1,20
+dc-tidal-basin,2025-03-01,15,florets_visible,Historic weather,2025-03-08,2025-03-18,2025-03-31,2025-03-16,2,1,23
+dc-tidal-basin,2025-03-01,15,florets_visible,HRRR + analogs,2025-03-09,2025-03-19,2025-03-31,2025-03-16,3,1,22
+dc-tidal-basin,2025-03-01,15,florets_visible,Observed days 1–2,2025-03-09,2025-03-17,2025-03-29,2025-03-16,1,1,20
+dc-tidal-basin,2025-03-01,15,florets_visible,Observed after day 7,2025-03-10,2025-03-15,2025-03-19,2025-03-16,-1,1,9
+dc-tidal-basin,2025-03-01,15,florets_visible,Observed future weather,2025-03-09,2025-03-13,2025-03-17,2025-03-16,-3,1,8
+dc-tidal-basin,2025-03-01,15,florets_visible,Legacy HRRR,2025-03-06,2025-03-14,2025-03-26,2025-03-16,-2,1,20
+dc-tidal-basin,2025-03-01,18,extension_of_florets,Calendar,2025-03-08,2025-03-17,2025-03-31,2025-03-19,-2,1,23
+dc-tidal-basin,2025-03-01,18,extension_of_florets,HRRR + GEFS,2025-03-13,2025-03-23,2025-04-02,2025-03-19,4,1,20
+dc-tidal-basin,2025-03-01,18,extension_of_florets,Chill + heat,2025-03-15,2025-03-25,2025-04-04,2025-03-19,6,1,20
+dc-tidal-basin,2025-03-01,18,extension_of_florets,Historic weather,2025-03-12,2025-03-23,2025-04-03,2025-03-19,4,1,22
+dc-tidal-basin,2025-03-01,18,extension_of_florets,HRRR + analogs,2025-03-13,2025-03-24,2025-04-03,2025-03-19,5,1,21
+dc-tidal-basin,2025-03-01,18,extension_of_florets,Observed days 1–2,2025-03-13,2025-03-22,2025-04-01,2025-03-19,3,1,19
+dc-tidal-basin,2025-03-01,18,extension_of_florets,Observed after day 7,2025-03-14,2025-03-18,2025-03-20,2025-03-19,-1,1,6
+dc-tidal-basin,2025-03-01,18,extension_of_florets,Observed future weather,2025-03-12,2025-03-16,2025-03-20,2025-03-19,-3,1,8
+dc-tidal-basin,2025-03-01,18,extension_of_florets,Legacy HRRR,2025-03-10,2025-03-18,2025-03-30,2025-03-19,-1,1,20
+dc-tidal-basin,2025-03-01,19,peduncle_elongation,Calendar,2025-03-12,2025-03-22,2025-04-03,2025-03-20,2,1,22
+dc-tidal-basin,2025-03-01,19,peduncle_elongation,HRRR + GEFS,2025-03-16,2025-03-27,2025-04-05,2025-03-20,7,1,20
+dc-tidal-basin,2025-03-01,19,peduncle_elongation,Chill + heat,2025-03-19,2025-03-28,2025-04-07,2025-03-20,8,1,19
+dc-tidal-basin,2025-03-01,19,peduncle_elongation,Historic weather,2025-03-15,2025-03-27,2025-04-05,2025-03-20,7,1,21
+dc-tidal-basin,2025-03-01,19,peduncle_elongation,HRRR + analogs,2025-03-16,2025-03-27,2025-04-06,2025-03-20,7,1,21
+dc-tidal-basin,2025-03-01,19,peduncle_elongation,Observed days 1–2,2025-03-16,2025-03-26,2025-04-04,2025-03-20,6,1,19
+dc-tidal-basin,2025-03-01,19,peduncle_elongation,Observed after day 7,2025-03-16,2025-03-20,2025-03-24,2025-03-20,0,1,8
+dc-tidal-basin,2025-03-01,19,peduncle_elongation,Observed future weather,2025-03-15,2025-03-19,2025-03-22,2025-03-20,-1,1,7
+dc-tidal-basin,2025-03-01,19,peduncle_elongation,Legacy HRRR,2025-03-13,2025-03-23,2025-04-03,2025-03-20,3,1,21
+dc-tidal-basin,2025-03-01,22,puffy_white,Calendar,2025-03-15,2025-03-26,2025-04-04,2025-03-23,3,1,20
+dc-tidal-basin,2025-03-01,22,puffy_white,HRRR + GEFS,2025-03-19,2025-03-30,2025-04-08,2025-03-23,7,1,20
+dc-tidal-basin,2025-03-01,22,puffy_white,Chill + heat,2025-03-21,2025-03-31,2025-04-10,2025-03-23,8,1,20
+dc-tidal-basin,2025-03-01,22,puffy_white,Historic weather,2025-03-17,2025-03-30,2025-04-08,2025-03-23,7,1,22
+dc-tidal-basin,2025-03-01,22,puffy_white,HRRR + analogs,2025-03-19,2025-03-31,2025-04-09,2025-03-23,8,1,21
+dc-tidal-basin,2025-03-01,22,puffy_white,Observed days 1–2,2025-03-18,2025-03-30,2025-04-08,2025-03-23,7,1,21
+dc-tidal-basin,2025-03-01,22,puffy_white,Observed after day 7,2025-03-18,2025-03-22,2025-03-26,2025-03-23,-1,1,8
+dc-tidal-basin,2025-03-01,22,puffy_white,Observed future weather,2025-03-16,2025-03-21,2025-03-25,2025-03-23,-2,1,9
+dc-tidal-basin,2025-03-01,22,puffy_white,Legacy HRRR,2025-03-15,2025-03-27,2025-04-06,2025-03-23,4,1,22
+dc-tidal-basin,2025-03-01,27,peak_bloom,Calendar,2025-03-20,2025-03-30,2025-04-09,2025-03-28,2,1,20
+dc-tidal-basin,2025-03-01,27,peak_bloom,HRRR + GEFS,2025-03-24,2025-04-03,2025-04-12,2025-03-28,6,1,19
+dc-tidal-basin,2025-03-01,27,peak_bloom,Chill + heat,2025-03-25,2025-04-04,2025-04-13,2025-03-28,7,1,19
+dc-tidal-basin,2025-03-01,27,peak_bloom,Historic weather,2025-03-22,2025-04-03,2025-04-12,2025-03-28,6,1,21
+dc-tidal-basin,2025-03-01,27,peak_bloom,HRRR + analogs,2025-03-23,2025-04-03,2025-04-12,2025-03-28,6,1,20
+dc-tidal-basin,2025-03-01,27,peak_bloom,Observed days 1–2,2025-03-23,2025-04-03,2025-04-12,2025-03-28,6,1,20
+dc-tidal-basin,2025-03-01,27,peak_bloom,Observed after day 7,2025-03-21,2025-03-25,2025-03-29,2025-03-28,-3,1,8
+dc-tidal-basin,2025-03-01,27,peak_bloom,Observed future weather,2025-03-20,2025-03-24,2025-03-29,2025-03-28,-4,1,9
+dc-tidal-basin,2025-03-01,27,peak_bloom,Legacy HRRR,2025-03-20,2025-03-31,2025-04-10,2025-03-28,3,1,21
+mi-meijer,2025-03-01,58,peak_bloom,External check,2025-04-17,2025-05-03,2025-05-18,2025-04-28,5,1,31
+dc-tidal-basin,2025-03-15,1,florets_visible,Calendar,2025-03-15,2025-03-15,2025-03-22,2025-03-16,-1,1,7
+dc-tidal-basin,2025-03-15,1,florets_visible,HRRR + GEFS,2025-03-15,2025-03-17,2025-03-22,2025-03-16,1,1,7
+dc-tidal-basin,2025-03-15,1,florets_visible,Chill + heat,2025-03-15,2025-03-17,2025-03-22,2025-03-16,1,1,7
+dc-tidal-basin,2025-03-15,1,florets_visible,Historic weather,2025-03-15,2025-03-20,2025-03-29,2025-03-16,4,1,14
+dc-tidal-basin,2025-03-15,1,florets_visible,HRRR + analogs,2025-03-15,2025-03-18,2025-03-26,2025-03-16,2,1,11
+dc-tidal-basin,2025-03-15,1,florets_visible,Observed days 1–2,2025-03-15,2025-03-17,2025-03-20,2025-03-16,1,1,5
+dc-tidal-basin,2025-03-15,1,florets_visible,Observed after day 7,2025-03-15,2025-03-17,2025-03-22,2025-03-16,1,1,7
+dc-tidal-basin,2025-03-15,1,florets_visible,Observed future weather,2025-03-15,2025-03-17,2025-03-20,2025-03-16,1,1,5
+dc-tidal-basin,2025-03-15,1,florets_visible,Legacy HRRR,2025-03-15,2025-03-18,2025-03-26,2025-03-16,2,1,11
+dc-tidal-basin,2025-03-15,4,extension_of_florets,Calendar,2025-03-15,2025-03-17,2025-03-31,2025-03-19,-2,1,16
+dc-tidal-basin,2025-03-15,4,extension_of_florets,HRRR + GEFS,2025-03-17,2025-03-20,2025-03-29,2025-03-19,1,1,12
+dc-tidal-basin,2025-03-15,4,extension_of_florets,Chill + heat,2025-03-17,2025-03-22,2025-03-28,2025-03-19,3,1,11
+dc-tidal-basin,2025-03-15,4,extension_of_florets,Historic weather,2025-03-17,2025-03-25,2025-04-02,2025-03-19,6,1,16
+dc-tidal-basin,2025-03-15,4,extension_of_florets,HRRR + analogs,2025-03-17,2025-03-23,2025-03-31,2025-03-19,4,1,14
+dc-tidal-basin,2025-03-15,4,extension_of_florets,Observed days 1–2,2025-03-16,2025-03-20,2025-03-28,2025-03-19,1,1,12
+dc-tidal-basin,2025-03-15,4,extension_of_florets,Observed after day 7,2025-03-17,2025-03-20,2025-03-25,2025-03-19,1,1,8
+dc-tidal-basin,2025-03-15,4,extension_of_florets,Observed future weather,2025-03-16,2025-03-20,2025-03-22,2025-03-19,1,1,6
+dc-tidal-basin,2025-03-15,4,extension_of_florets,Legacy HRRR,2025-03-18,2025-03-24,2025-03-30,2025-03-19,5,1,12
+dc-tidal-basin,2025-03-15,5,peduncle_elongation,Calendar,2025-03-15,2025-03-22,2025-04-03,2025-03-20,2,1,19
+dc-tidal-basin,2025-03-15,5,peduncle_elongation,HRRR + GEFS,2025-03-19,2025-03-25,2025-04-01,2025-03-20,5,1,13
+dc-tidal-basin,2025-03-15,5,peduncle_elongation,Chill + heat,2025-03-20,2025-03-26,2025-03-31,2025-03-20,6,1,11
+dc-tidal-basin,2025-03-15,5,peduncle_elongation,Historic weather,2025-03-20,2025-03-28,2025-04-04,2025-03-20,8,1,15
+dc-tidal-basin,2025-03-15,5,peduncle_elongation,HRRR + analogs,2025-03-20,2025-03-27,2025-04-03,2025-03-20,7,1,14
+dc-tidal-basin,2025-03-15,5,peduncle_elongation,Observed days 1–2,2025-03-19,2025-03-25,2025-03-31,2025-03-20,5,1,12
+dc-tidal-basin,2025-03-15,5,peduncle_elongation,Observed after day 7,2025-03-19,2025-03-24,2025-03-28,2025-03-20,4,1,9
+dc-tidal-basin,2025-03-15,5,peduncle_elongation,Observed future weather,2025-03-19,2025-03-22,2025-03-25,2025-03-20,2,1,6
+dc-tidal-basin,2025-03-15,5,peduncle_elongation,Legacy HRRR,2025-03-21,2025-03-28,2025-04-03,2025-03-20,8,0,13
+dc-tidal-basin,2025-03-15,8,puffy_white,Calendar,2025-03-15,2025-03-26,2025-04-04,2025-03-23,3,1,20
+dc-tidal-basin,2025-03-15,8,puffy_white,HRRR + GEFS,2025-03-23,2025-03-29,2025-04-04,2025-03-23,6,1,12
+dc-tidal-basin,2025-03-15,8,puffy_white,Chill + heat,2025-03-25,2025-03-29,2025-04-04,2025-03-23,6,0,10
+dc-tidal-basin,2025-03-15,8,puffy_white,Historic weather,2025-03-23,2025-03-31,2025-04-08,2025-03-23,8,1,16
+dc-tidal-basin,2025-03-15,8,puffy_white,HRRR + analogs,2025-03-23,2025-03-30,2025-04-06,2025-03-23,7,1,14
+dc-tidal-basin,2025-03-15,8,puffy_white,Observed days 1–2,2025-03-23,2025-03-28,2025-04-03,2025-03-23,5,1,11
+dc-tidal-basin,2025-03-15,8,puffy_white,Observed after day 7,2025-03-23,2025-03-27,2025-03-29,2025-03-23,4,1,6
+dc-tidal-basin,2025-03-15,8,puffy_white,Observed future weather,2025-03-21,2025-03-24,2025-03-28,2025-03-23,1,1,7
+dc-tidal-basin,2025-03-15,8,puffy_white,Legacy HRRR,2025-03-24,2025-03-30,2025-04-06,2025-03-23,7,0,13
+dc-tidal-basin,2025-03-15,13,peak_bloom,Calendar,2025-03-20,2025-03-30,2025-04-09,2025-03-28,2,1,20
+dc-tidal-basin,2025-03-15,13,peak_bloom,HRRR + GEFS,2025-03-27,2025-04-02,2025-04-08,2025-03-28,5,1,12
+dc-tidal-basin,2025-03-15,13,peak_bloom,Chill + heat,2025-03-28,2025-04-03,2025-04-08,2025-03-28,6,1,11
+dc-tidal-basin,2025-03-15,13,peak_bloom,Historic weather,2025-03-28,2025-04-03,2025-04-11,2025-03-28,6,1,14
+dc-tidal-basin,2025-03-15,13,peak_bloom,HRRR + analogs,2025-03-27,2025-04-03,2025-04-10,2025-03-28,6,1,14
+dc-tidal-basin,2025-03-15,13,peak_bloom,Observed days 1–2,2025-03-27,2025-04-01,2025-04-08,2025-03-28,4,1,12
+dc-tidal-basin,2025-03-15,13,peak_bloom,Observed after day 7,2025-03-27,2025-03-29,2025-03-31,2025-03-28,1,1,4
+dc-tidal-basin,2025-03-15,13,peak_bloom,Observed future weather,2025-03-25,2025-03-28,2025-03-30,2025-03-28,0,1,5
+dc-tidal-basin,2025-03-15,13,peak_bloom,Legacy HRRR,2025-03-28,2025-04-03,2025-04-10,2025-03-28,6,1,13
+mi-meijer,2025-03-15,44,peak_bloom,External check,2025-04-16,2025-05-02,2025-05-17,2025-04-28,4,1,31
+dc-tidal-basin,2026-03-01,10,green_buds,Calendar,2026-03-01,2026-03-04,2026-03-14,2026-03-11,-7,1,13
+dc-tidal-basin,2026-03-01,10,green_buds,HRRR + GEFS,2026-03-05,2026-03-07,2026-03-15,2026-03-11,-4,1,10
+dc-tidal-basin,2026-03-01,10,green_buds,Chill + heat,2026-03-01,2026-03-07,2026-03-16,2026-03-11,-4,1,15
+dc-tidal-basin,2026-03-01,10,green_buds,Historic weather,2026-03-05,2026-03-14,2026-03-28,2026-03-11,3,1,23
+dc-tidal-basin,2026-03-01,10,green_buds,HRRR + analogs,2026-03-06,2026-03-14,2026-03-28,2026-03-11,3,1,22
+dc-tidal-basin,2026-03-01,10,green_buds,Observed days 1–2,2026-03-05,2026-03-07,2026-03-14,2026-03-11,-4,1,9
+dc-tidal-basin,2026-03-01,10,green_buds,Observed after day 7,2026-03-05,2026-03-07,2026-03-09,2026-03-11,-4,0,4
+dc-tidal-basin,2026-03-01,10,green_buds,Observed future weather,2026-03-06,2026-03-09,2026-03-11,2026-03-11,-2,1,5
+dc-tidal-basin,2026-03-01,10,green_buds,Legacy HRRR,2026-03-06,2026-03-14,2026-03-27,2026-03-11,3,1,21
+dc-tidal-basin,2026-03-01,12,florets_visible,Calendar,2026-03-05,2026-03-13,2026-03-22,2026-03-13,0,1,17
+dc-tidal-basin,2026-03-01,12,florets_visible,HRRR + GEFS,2026-03-07,2026-03-13,2026-03-26,2026-03-13,0,1,19
+dc-tidal-basin,2026-03-01,12,florets_visible,Chill + heat,2026-03-06,2026-03-14,2026-03-25,2026-03-13,1,1,19
+dc-tidal-basin,2026-03-01,12,florets_visible,Historic weather,2026-03-11,2026-03-22,2026-04-03,2026-03-13,9,1,23
+dc-tidal-basin,2026-03-01,12,florets_visible,HRRR + analogs,2026-03-13,2026-03-23,2026-04-03,2026-03-13,10,1,21
+dc-tidal-basin,2026-03-01,12,florets_visible,Observed days 1–2,2026-03-07,2026-03-13,2026-03-25,2026-03-13,0,1,18
+dc-tidal-basin,2026-03-01,12,florets_visible,Observed after day 7,2026-03-07,2026-03-10,2026-03-12,2026-03-13,-3,0,5
+dc-tidal-basin,2026-03-01,12,florets_visible,Observed future weather,2026-03-10,2026-03-12,2026-03-20,2026-03-13,-1,1,10
+dc-tidal-basin,2026-03-01,12,florets_visible,Legacy HRRR,2026-03-12,2026-03-22,2026-04-02,2026-03-13,9,1,21
+dc-tidal-basin,2026-03-01,15,extension_of_florets,Calendar,2026-03-09,2026-03-18,2026-03-31,2026-03-16,2,1,22
+dc-tidal-basin,2026-03-01,15,extension_of_florets,HRRR + GEFS,2026-03-11,2026-03-18,2026-03-30,2026-03-16,2,1,19
+dc-tidal-basin,2026-03-01,15,extension_of_florets,Chill + heat,2026-03-10,2026-03-18,2026-03-30,2026-03-16,2,1,20
+dc-tidal-basin,2026-03-01,15,extension_of_florets,Historic weather,2026-03-15,2026-03-26,2026-04-06,2026-03-16,10,1,22
+dc-tidal-basin,2026-03-01,15,extension_of_florets,HRRR + analogs,2026-03-15,2026-03-27,2026-04-06,2026-03-16,11,1,22
+dc-tidal-basin,2026-03-01,15,extension_of_florets,Observed days 1–2,2026-03-10,2026-03-18,2026-03-30,2026-03-16,2,1,20
+dc-tidal-basin,2026-03-01,15,extension_of_florets,Observed after day 7,2026-03-09,2026-03-11,2026-03-16,2026-03-16,-5,1,7
+dc-tidal-basin,2026-03-01,15,extension_of_florets,Observed future weather,2026-03-11,2026-03-15,2026-03-22,2026-03-16,-1,1,11
+dc-tidal-basin,2026-03-01,15,extension_of_florets,Legacy HRRR,2026-03-15,2026-03-26,2026-04-05,2026-03-16,10,1,21
+dc-tidal-basin,2026-03-01,20,peduncle_elongation,Calendar,2026-03-12,2026-03-22,2026-04-03,2026-03-21,1,1,22
+dc-tidal-basin,2026-03-01,20,peduncle_elongation,HRRR + GEFS,2026-03-14,2026-03-23,2026-04-03,2026-03-21,2,1,20
+dc-tidal-basin,2026-03-01,20,peduncle_elongation,Chill + heat,2026-03-13,2026-03-23,2026-04-02,2026-03-21,2,1,20
+dc-tidal-basin,2026-03-01,20,peduncle_elongation,Historic weather,2026-03-17,2026-03-29,2026-04-08,2026-03-21,8,1,22
+dc-tidal-basin,2026-03-01,20,peduncle_elongation,HRRR + analogs,2026-03-18,2026-03-30,2026-04-09,2026-03-21,9,1,22
+dc-tidal-basin,2026-03-01,20,peduncle_elongation,Observed days 1–2,2026-03-13,2026-03-23,2026-04-02,2026-03-21,2,1,20
+dc-tidal-basin,2026-03-01,20,peduncle_elongation,Observed after day 7,2026-03-10,2026-03-14,2026-03-21,2026-03-21,-7,1,11
+dc-tidal-basin,2026-03-01,20,peduncle_elongation,Observed future weather,2026-03-14,2026-03-21,2026-03-26,2026-03-21,0,1,12
+dc-tidal-basin,2026-03-01,20,peduncle_elongation,Legacy HRRR,2026-03-18,2026-03-29,2026-04-08,2026-03-21,8,1,21
+dc-tidal-basin,2026-03-01,21,puffy_white,Calendar,2026-03-16,2026-03-26,2026-04-04,2026-03-22,4,1,19
+dc-tidal-basin,2026-03-01,21,puffy_white,HRRR + GEFS,2026-03-16,2026-03-27,2026-04-06,2026-03-22,5,1,21
+dc-tidal-basin,2026-03-01,21,puffy_white,Chill + heat,2026-03-16,2026-03-27,2026-04-06,2026-03-22,5,1,21
+dc-tidal-basin,2026-03-01,21,puffy_white,Historic weather,2026-03-20,2026-04-01,2026-04-11,2026-03-22,10,1,22
+dc-tidal-basin,2026-03-01,21,puffy_white,HRRR + analogs,2026-03-21,2026-04-02,2026-04-11,2026-03-22,11,1,21
+dc-tidal-basin,2026-03-01,21,puffy_white,Observed days 1–2,2026-03-16,2026-03-27,2026-04-06,2026-03-22,5,1,21
+dc-tidal-basin,2026-03-01,21,puffy_white,Observed after day 7,2026-03-11,2026-03-20,2026-03-22,2026-03-22,-2,1,11
+dc-tidal-basin,2026-03-01,21,puffy_white,Observed future weather,2026-03-16,2026-03-23,2026-03-27,2026-03-22,1,1,11
+dc-tidal-basin,2026-03-01,21,puffy_white,Legacy HRRR,2026-03-21,2026-04-01,2026-04-11,2026-03-22,10,1,21
+dc-tidal-basin,2026-03-01,25,peak_bloom,Calendar,2026-03-20,2026-03-30,2026-04-09,2026-03-26,4,1,20
+dc-tidal-basin,2026-03-01,25,peak_bloom,HRRR + GEFS,2026-03-21,2026-03-31,2026-04-10,2026-03-26,5,1,20
+dc-tidal-basin,2026-03-01,25,peak_bloom,Chill + heat,2026-03-21,2026-03-31,2026-04-10,2026-03-26,5,1,20
+dc-tidal-basin,2026-03-01,25,peak_bloom,Historic weather,2026-03-25,2026-04-05,2026-04-14,2026-03-26,10,1,20
+dc-tidal-basin,2026-03-01,25,peak_bloom,HRRR + analogs,2026-03-25,2026-04-05,2026-04-14,2026-03-26,10,1,20
+dc-tidal-basin,2026-03-01,25,peak_bloom,Observed days 1–2,2026-03-20,2026-03-31,2026-04-10,2026-03-26,5,1,21
+dc-tidal-basin,2026-03-01,25,peak_bloom,Observed after day 7,2026-03-16,2026-03-22,2026-03-29,2026-03-26,-4,1,13
+dc-tidal-basin,2026-03-01,25,peak_bloom,Observed future weather,2026-03-22,2026-03-26,2026-03-31,2026-03-26,0,1,9
+dc-tidal-basin,2026-03-01,25,peak_bloom,Legacy HRRR,2026-03-25,2026-04-04,2026-04-14,2026-03-26,9,1,20
+dc-tidal-basin,2026-03-15,1,extension_of_florets,Calendar,2026-03-15,2026-03-18,2026-03-31,2026-03-16,2,1,16
+dc-tidal-basin,2026-03-15,1,extension_of_florets,HRRR + GEFS,2026-03-15,2026-03-20,2026-03-22,2026-03-16,4,1,7
+dc-tidal-basin,2026-03-15,1,extension_of_florets,Chill + heat,2026-03-16,2026-03-20,2026-03-21,2026-03-16,4,1,5
+dc-tidal-basin,2026-03-15,1,extension_of_florets,Historic weather,2026-03-15,2026-03-18,2026-03-27,2026-03-16,2,1,12
+dc-tidal-basin,2026-03-15,1,extension_of_florets,HRRR + analogs,2026-03-15,2026-03-18,2026-03-24,2026-03-16,2,1,9
+dc-tidal-basin,2026-03-15,1,extension_of_florets,Observed days 1–2,2026-03-15,2026-03-20,2026-03-22,2026-03-16,4,1,7
+dc-tidal-basin,2026-03-15,1,extension_of_florets,Observed after day 7,2026-03-15,2026-03-20,2026-03-22,2026-03-16,4,1,7
+dc-tidal-basin,2026-03-15,1,extension_of_florets,Observed future weather,2026-03-15,2026-03-20,2026-03-21,2026-03-16,4,1,6
+dc-tidal-basin,2026-03-15,1,extension_of_florets,Legacy HRRR,2026-03-15,2026-03-18,2026-03-24,2026-03-16,2,1,9
+dc-tidal-basin,2026-03-15,6,peduncle_elongation,Calendar,2026-03-15,2026-03-22,2026-04-03,2026-03-21,1,1,19
+dc-tidal-basin,2026-03-15,6,peduncle_elongation,HRRR + GEFS,2026-03-20,2026-03-22,2026-03-29,2026-03-21,1,1,9
+dc-tidal-basin,2026-03-15,6,peduncle_elongation,Chill + heat,2026-03-20,2026-03-23,2026-03-28,2026-03-21,2,1,8
+dc-tidal-basin,2026-03-15,6,peduncle_elongation,Historic weather,2026-03-17,2026-03-23,2026-03-30,2026-03-21,2,1,13
+dc-tidal-basin,2026-03-15,6,peduncle_elongation,HRRR + analogs,2026-03-17,2026-03-22,2026-03-29,2026-03-21,1,1,12
+dc-tidal-basin,2026-03-15,6,peduncle_elongation,Observed days 1–2,2026-03-20,2026-03-22,2026-03-29,2026-03-21,1,1,9
+dc-tidal-basin,2026-03-15,6,peduncle_elongation,Observed after day 7,2026-03-20,2026-03-22,2026-03-25,2026-03-21,1,1,5
+dc-tidal-basin,2026-03-15,6,peduncle_elongation,Observed future weather,2026-03-20,2026-03-22,2026-03-23,2026-03-21,1,1,3
+dc-tidal-basin,2026-03-15,6,peduncle_elongation,Legacy HRRR,2026-03-18,2026-03-23,2026-03-29,2026-03-21,2,1,11
+dc-tidal-basin,2026-03-15,7,puffy_white,Calendar,2026-03-16,2026-03-26,2026-04-04,2026-03-22,4,1,19
+dc-tidal-basin,2026-03-15,7,puffy_white,HRRR + GEFS,2026-03-23,2026-03-27,2026-04-01,2026-03-22,5,0,9
+dc-tidal-basin,2026-03-15,7,puffy_white,Chill + heat,2026-03-23,2026-03-27,2026-03-31,2026-03-22,5,0,8
+dc-tidal-basin,2026-03-15,7,puffy_white,Historic weather,2026-03-20,2026-03-27,2026-04-03,2026-03-22,5,1,14
+dc-tidal-basin,2026-03-15,7,puffy_white,HRRR + analogs,2026-03-20,2026-03-27,2026-04-01,2026-03-22,5,1,12
+dc-tidal-basin,2026-03-15,7,puffy_white,Observed days 1–2,2026-03-23,2026-03-27,2026-04-01,2026-03-22,5,0,9
+dc-tidal-basin,2026-03-15,7,puffy_white,Observed after day 7,2026-03-22,2026-03-26,2026-03-27,2026-03-22,4,1,5
+dc-tidal-basin,2026-03-15,7,puffy_white,Observed future weather,2026-03-22,2026-03-25,2026-03-27,2026-03-22,3,1,5
+dc-tidal-basin,2026-03-15,7,puffy_white,Legacy HRRR,2026-03-20,2026-03-27,2026-04-02,2026-03-22,5,1,13
+dc-tidal-basin,2026-03-15,11,peak_bloom,Calendar,2026-03-20,2026-03-30,2026-04-09,2026-03-26,4,1,20
+dc-tidal-basin,2026-03-15,11,peak_bloom,HRRR + GEFS,2026-03-26,2026-03-31,2026-04-07,2026-03-26,5,1,12
+dc-tidal-basin,2026-03-15,11,peak_bloom,Chill + heat,2026-03-27,2026-03-31,2026-04-06,2026-03-26,5,0,10
+dc-tidal-basin,2026-03-15,11,peak_bloom,Historic weather,2026-03-24,2026-03-31,2026-04-07,2026-03-26,5,1,14
+dc-tidal-basin,2026-03-15,11,peak_bloom,HRRR + analogs,2026-03-24,2026-03-31,2026-04-07,2026-03-26,5,1,14
+dc-tidal-basin,2026-03-15,11,peak_bloom,Observed days 1–2,2026-03-26,2026-03-31,2026-04-07,2026-03-26,5,1,12
+dc-tidal-basin,2026-03-15,11,peak_bloom,Observed after day 7,2026-03-26,2026-03-29,2026-03-31,2026-03-26,3,1,5
+dc-tidal-basin,2026-03-15,11,peak_bloom,Observed future weather,2026-03-26,2026-03-29,2026-03-31,2026-03-26,3,1,5
+dc-tidal-basin,2026-03-15,11,peak_bloom,Legacy HRRR,2026-03-24,2026-03-31,2026-04-07,2026-03-26,5,1,14
