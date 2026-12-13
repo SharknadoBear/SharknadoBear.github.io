@@ -1,13 +1,13 @@
 @font-face{font-family:Fraunces;src:url('../fonts/Fraunces.woff2')}@font-face{font-family:Caveat;src:url('../fonts/Caveat.woff2')}@font-face{font-family:DM;src:url('../fonts/DMSans.woff2')}
-:root{--ink:#352733;--deep:#923153;--muted:#695967;--paper:#fcf8f1;--pale:#fae6e6;--line:#e3cfbf;--pink:#be416a;--tint:#fff3f3;--coast:#c2a08b}
-.history{--ink:#153340;--deep:#155576;--muted:#486473;--paper:#f3f8f8;--pale:#d9eff3;--line:#bfd5dd;--pink:#1983a4;--tint:#effbff;--coast:#8cabb4}
-body{font-family:DM,system-ui,sans-serif;color:var(--ink);background-color:var(--paper);background-image:radial-gradient(#88663a15 .7px,transparent .8px);background-size:6px 6px}
+:root{--ink:#3e333b;--deep:#704d5a;--muted:#705e66;--paper:#faf5ef;--pale:#f5e4e2;--line:#e4d7d2;--pink:#925369;--tint:#fff5f3;--coast:#c6b7b5}
+
+body{font-family:DM,system-ui,sans-serif;color:var(--ink);background-color:var(--paper);background-size:6px 6px}
 h1,h2,.stat b,.readpeak b,.detail h2,.catalog-title{font-family:Fraunces,Georgia,serif;font-weight:480}
 header{align-items:center;padding-top:18px;padding-bottom:14px;gap:12px}
 h1{margin:8px 0 0;font-size:clamp(38px,4.2vw,66px);letter-spacing:-.046em;line-height:1.1}
 .tag{margin:5px 0 0;font:500 27px/1.1 Caveat,cursive;color:var(--deep)}.eyebrow{letter-spacing:1.6px;font-size:10px;color:var(--deep)}.eyebrow a{text-decoration:none}
 .stat b{color:var(--deep)}.stat span{font-size:12px}.stats{padding:0;gap:23px}
-#spray{width:min(20vw,270px);filter:drop-shadow(1px 3px 2px #4c25122b)}#spray svg{display:block;width:100%}
+#spray{width:min(20vw,270px);filter:none}#spray svg{display:block;width:100%}
 button,select{font-family:inherit}button:disabled{opacity:.45;cursor:default}
 .desk,.under,.modes,.dates,.compare,.reportControls,.step,.readtop,.readpeak,#guide{display:flex;align-items:center;gap:12px}
 .desk{flex-wrap:wrap;border-top:1px solid var(--coast);padding:16px 0 4px;gap:14px;font-size:14px}
@@ -22,20 +22,21 @@ input{accent-color:var(--deep)}#timeline{min-width:40px;flex:1;cursor:pointer}
 .layout{grid-template-columns:minmax(0,1fr) minmax(295px,26%);gap:18px;align-items:start}
 .map-card,.detail,#performance,.catalog{background:#fffefafb;box-shadow:0 4px 16px #533c3010;border:1px solid var(--line);border-radius:18px}
 .map-top{padding:14px 21px;border-bottom:1px solid var(--line)}
-.map-wrap{background:radial-gradient(ellipse at 23% 16%,#fffefa 10%,transparent 64%),linear-gradient(136deg,var(--pale),#fdfbf4 33%,#eef3ef 73%,var(--tint))}
-#map{height:auto;aspect-ratio:960/590}.state{fill:#fffcf5;stroke:var(--coast);stroke-width:1.1}.history .state{fill:#f6fdff}
+.map-wrap{background:var(--paper)}
+#map{height:auto;aspect-ratio:960/590}.state{fill:#fffcf5;stroke:var(--coast);stroke-width:1.1}
 .state-label{font-size:11px;letter-spacing:.3px;fill:var(--muted)}.map-controls{position:static;padding:10px 14px;gap:5px;border-top:1px solid var(--line);background:#fffefb}
 .map-controls button{border-radius:17px;padding:5px 11px;background:var(--tint)}
 .map-controls #zoom-in,.map-controls #zoom-out{font-weight:bold;min-width:34px;font-size:16px}
+.pin[data-phase="0"] .clusterNum circle{fill:#555}
 .pin,.pin:hover,.pin:focus{fill:none;stroke:none;cursor:pointer;outline:none}
-.metal{filter:drop-shadow(1px 2px 1.2px #49292e50)}.pin:hover .metal,.pin:focus .metal{filter:drop-shadow(0 0 3px var(--deep))}
+
 .pin:focus-visible>circle:first-child{stroke:var(--deep);stroke-width:2}.halo{stroke:var(--deep);stroke-width:1.9;fill:var(--pale);vector-effect:non-scaling-stroke}
-#guide{justify-content:space-around;border-top:1px solid var(--line);padding:12px 10px 14px;gap:3px}
-#guide div{flex:1;text-align:center;font-size:11px;color:var(--muted)}#guide svg{display:block;margin:auto;filter:drop-shadow(1px 2px 1px #5a2c2b33)}
+
+
 .map-note,.candidate-control,.inventory-summary{font-size:12px;line-height:1.5}
 .detail{padding:21px;max-height:880px;overflow:auto}.detail h2{font-size:29px;line-height:1.1;margin-bottom:6px}
-.reading{padding:14px;margin:16px 0;background:linear-gradient(130deg,var(--tint),white);border:1px solid var(--line);border-radius:13px;font-size:14px}
-.readtop{padding-bottom:8px;border-bottom:1px solid var(--line)}.readtop svg{flex:none;filter:drop-shadow(1px 2px 2px #6c332d38)}
+.reading{padding:14px;margin:16px 0;background:var(--tint);border:1px solid var(--line);border-radius:13px;font-size:14px}
+.readtop{padding-bottom:8px;border-bottom:1px solid var(--line)}.readtop svg{flex:none;filter:none}
 .readtop small,.meta{color:var(--muted);font-size:12px}.readtop strong{font:500 21px/1.15 Fraunces,Georgia,serif;display:block}
 .readpeak{justify-content:space-between;align-items:baseline;margin-top:12px;gap:4px;flex-wrap:wrap}.readpeak b{font-size:21px;color:var(--deep)}
 .band{font-weight:600;color:var(--deep);font-size:13px}.odds{margin:8px 0}.odds b{color:var(--deep)}
@@ -49,3 +50,124 @@ input{accent-color:var(--deep)}#timeline{min-width:40px;flex:1;cursor:pointer}
 @media(max-width:780px){header,main,footer{padding-left:14px;padding-right:14px}header{display:grid;position:relative;grid-template-columns:1fr 85px;gap:5px;padding-bottom:12px}.cover{grid-column:1/3}.stats{margin:12px 0 0;gap:22px}.stat b{font-size:21px}.stat span{font-size:11px}.tag{font-size:22px}#spray{grid-area:2/2;width:86px;align-self:end}.eyebrow{font-size:9px;letter-spacing:1px}.desk{gap:9px;padding-top:10px}.dates{flex-basis:100%;order:3}.modes button{font-size:13px;padding:9px 12px}.compare{font-size:12px}.under{font-size:11px;align-items:start;gap:5px}.layout{grid-template-columns:1fr}.map-controls{padding:7px}.map-controls button{font-size:11px;padding:4px 8px}.detail{max-height:none;padding:18px}.map-note{gap:2px}#guide{padding:8px 5px}#guide svg{width:35px;height:35px}#performance{padding:16px}.map-top{padding:10px 14px}.map-card{min-width:0}.stats{grid-area:2/1}.state-label{display:none}.legend{font-size:11px}#map{height:auto}.desk select{max-width:160px}}
 @media(max-width:380px){.stats{gap:10px}#spray{width:68px}.under{flex-wrap:wrap}.desk{gap:6px}.modes button{padding:8px}.tag{font-size:19px}}
 @media(max-width:780px){#runChoice{max-width:194px}#runWrap{font-size:12px}.desk select{padding:6px 3px}.desk{font-size:13px}}
+
+/* Map artwork and playback. All marker colors are flat fills. */
+body{background-image:none}
+header{padding-top:24px;padding-bottom:20px}
+#spray{max-width:210px}
+.desk{gap:12px}.dates{min-width:306px}.modes,.modes button[aria-pressed=true],.map-card,.detail,#performance,.catalog{box-shadow:none}
+button.play{cursor:pointer;background:var(--deep);border:none;border-radius:24px;color:white;height:38px;padding:0 14px;font-size:13px;font-weight:650}
+button.play[aria-pressed=true]{background:var(--ink)}
+#playSeason{width:38px;font-size:12px;padding:0 0 0 2px;flex:none}
+#playSeason[aria-pressed=true]{padding:0}
+#timeline{min-height:36px;margin:0}
+#map{background:#f6f0e9}
+.state{fill:#fffefd;stroke:#cbbdb7;stroke-width:1.1}
+
+.state-label{font-size:10px;fill:#655c55;opacity:.8}
+.map-top{padding:10px 16px}
+.map-wrap>.map-controls{position:absolute;right:auto;left:10px;bottom:8px;top:auto;padding:0;border:none;background:none}
+.map-wrap>.map-controls button{padding:4px 10px;min-height:32px;border-radius:9px;background:#fffefa}
+.map-wrap>.map-controls button:hover{background:var(--pale)}
+#map{padding-bottom:25px;box-sizing:content-box}
+.pin:hover>circle:first-child,.pin:focus-visible>circle:first-child{stroke:var(--deep);stroke-width:1.4}
+.bloom-guide{border-top:1px solid var(--line);padding:12px 18px;background:#fffefa}
+.guide-head{display:flex;align-items:center;gap:12px}
+.guide-label{flex:1;min-width:0}
+#guideSource{font:650 11px/1.4 DM,system-ui;letter-spacing:.06em;color:var(--deep);text-transform:uppercase;text-overflow:ellipsis;white-space:nowrap;overflow:hidden}
+#stageName{font:520 24px/1.2 Fraunces,Georgia,serif;display:inline-block;margin-right:10px}
+#stageDate{font:500 13px/1.2 DM,system-ui;color:var(--muted)}
+#guide-icon svg,#guide svg{display:block;margin:auto}
+#guide{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:4px;margin:9px 0}
+#guide button{background:none;border:1px solid transparent;border-radius:12px;font:530 11px/1.15 DM,system-ui;color:var(--muted);padding:4px 0 8px;min-height:72px;height:100%}
+#guide button:hover{background:var(--tint)}
+#guide button[aria-pressed=true]{color:var(--deep);border-color:var(--deep);background:var(--tint);font-weight:700}
+#guide button span{display:block}
+.guide-foot{display:flex;gap:6px;align-items:center;justify-content:space-between;font-size:12px;line-height:1.35;color:var(--muted);min-height:28px}
+#resumeMap{white-space:nowrap;border:0;border-bottom:1px solid currentColor;color:var(--deep);padding:3px;background:transparent;font-weight:650}
+.atlas-tools{border-top:1px solid var(--line)}
+.atlas-tools summary{color:var(--muted);font-size:13px;padding:12px 17px;cursor:pointer}
+.atlas-tools .map-controls{display:flex;flex-wrap:wrap}
+.detail{max-height:990px}
+@media(max-width:1150px){#guide{grid-template-columns:repeat(4,minmax(0,1fr))}#guide button{min-height:65px}#guide svg{height:40px;width:40px}}
+@media(max-width:780px){
+ header{display:flex;flex-direction:column;align-items:flex-start;position:relative;padding:14px 14px 10px;gap:6px}.cover{width:100%}h1{font-size:clamp(29px,9.3vw,43px);margin-top:6px}
+ .tag{display:none}#spray{width:76px}.stats{gap:16px;margin-top:0}
+ .stat b{font-size:19px}.stat span{font-size:11px}.stat{display:flex;gap:4px;align-items:baseline}
+ .stats{grid-column:1/3}.stat span{max-width:100px}
+ #spray{position:absolute;top:5px;right:14px;width:58px}
+ .desk{gap:6px 10px;padding:9px 0 0}
+ .dates{order:3;min-width:0;gap:7px}.compare{font-size:12px;gap:2px}
+ .modes button{font-size:12px;padding:8px 10px}#playSeason{width:33px;height:33px}
+ #yearWrap{margin-left:auto}#runWrap{font-size:12px}
+ .under{margin:3px 0 10px;flex-wrap:nowrap}.under a{font-size:11px}
+ #viewDate{min-width:80px;font-size:12px}#gotoPeak{font-size:12px;padding:6px 10px}
+ .map-top{display:flex;justify-content:space-between;padding:8px 10px;gap:3px}.map-top strong{font-size:12px}
+ .legend{font-size:10px}
+ #map{padding-bottom:30px}
+ .bloom-guide{padding:8px 9px 6px}
+ .guide-head{gap:7px}#guide-icon svg{width:60px;height:60px}
+ #guideSource{font-size:10px}#stageName{font-size:19px;display:block;margin:1px 0}#stageDate{display:block;font-size:11px}
+ #playStages{height:36px;font-size:12px;padding:0 12px}
+ #guide{grid-template-columns:repeat(4,minmax(0,1fr));gap:3px;margin:6px 0 3px}
+ #guide button{min-height:0;padding:1px 0 5px;font-size:10.7px}
+ #guide svg{height:40px;width:40px}
+ .guide-foot{font-size:11px}.atlas-tools summary{padding:10px}
+ .detail{max-height:none}
+}
+@media(max-width:370px){#spray{width:44px}.eyebrow{font-size:8px}.stat{display:block}.stats{gap:22px}#guide button{font-size:10px}.dates{gap:4px}.modes button{padding:7px 8px}}
+
+/* A single, fixed temperature key across dates and forecasts. */
+.weather-panel{background:#fffdf9;padding:11px 16px 10px;border-bottom:1px solid var(--line);font-size:12px}
+.weather-panel [hidden],#weather-sample[hidden]{display:none!important}
+.weather-bar,.weather-controls,.weather-toggle,#weather-days{display:flex;align-items:center}
+.weather-bar{gap:11px;min-height:32px}
+.weather-toggle{gap:7px;font-weight:700;font-size:13px;cursor:pointer;color:var(--deep);position:relative}
+.weather-toggle input{position:absolute;left:0;z-index:1;opacity:0;margin:0;width:31px;height:25px;cursor:pointer}
+.weather-switch{display:block;border-radius:20px;background:#d6c8cb;width:31px;height:18px;padding:3px}
+.weather-switch:before{content:"";display:block;border-radius:50%;width:12px;height:12px;background:white}
+.weather-toggle input:checked+.weather-switch{background:var(--deep)}
+.weather-toggle input:checked+.weather-switch:before{transform:translateX(13px)}
+.weather-toggle input:focus-visible+.weather-switch{outline:2px solid var(--deep);outline-offset:2px}
+.weather-toggle input:disabled+.weather-switch{background:#dbd6d4}
+.weather-time,#weather-message,#temperature-model{color:var(--muted);font-variant-numeric:tabular-nums}
+#temperature-scale{margin-left:auto;flex:1;max-width:390px}
+.temperature-swatches{border-radius:6px;height:10px}
+.temperature-ticks{display:flex;justify-content:space-between;font-size:11px;color:var(--muted);line-height:1.2;margin-top:4px}
+.weather-controls{justify-content:space-between;gap:6px;margin-top:7px}
+#weather-message{margin-left:auto}
+#weather-days{gap:4px;justify-content:space-between}
+#weather-days button{border:1px solid transparent;padding:6px 8px;border-radius:8px;font:550 12px/1.2 DM,system-ui;background:transparent;color:var(--deep)}
+#weather-days button:hover{border-color:var(--line);background:var(--tint)}
+#weather-days button[aria-pressed=true]{background:var(--deep);color:white}
+#map.weather-on .state{fill:transparent;stroke:#fffaf6;stroke-width:1.35;cursor:crosshair}
+#map.weather-on .state-label{fill:#4f4147;paint-order:stroke;stroke:#ffffffa0;stroke-width:2px;pointer-events:none}
+#map.weather-on .flower-face{filter:none}
+#weather-sample{position:absolute;z-index:3;pointer-events:none;color:#fffaf8;background:#523742;font:600 12px/1.2 DM,system-ui;border-radius:8px;padding:7px 9px}
+@media(max-width:1180px){
+ .weather-controls,.weather-bar{flex-wrap:wrap}
+ #temperature-scale{min-width:190px}
+ #weather-days{gap:1px}
+ #weather-days button{font-size:11px;padding:6px 5px}
+}
+@media(max-width:980px){
+ .weather-panel{padding:7px 11px}
+ .weather-toggle{font-size:12px}
+ #temperature-scale{max-width:none;flex-basis:100%}
+ .weather-time{margin-left:auto}
+ .weather-bar{gap:5px}
+ .weather-controls{margin-top:4px;gap:1px}
+ #temperature-model{font-size:11px}
+ #weather-days{width:100%;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:1px}
+ #weather-days button{font-size:10.5px;padding:6px 0;min-height:31px}
+ .temperature-swatches{height:8px}
+ .temperature-ticks{font-size:10px}
+ #weather-message{font-size:11px;margin-left:0}
+}
+@media(max-width:370px){#weather-days button{font-size:10px}}
+
+#temperature-here{margin:0 0 13px;display:flex;align-items:center;color:var(--deep);font-size:12px;gap:7px}
+#temperature-here b{font:600 17px DM,system-ui;font-variant-numeric:tabular-nums}
+#temperature-here i{width:12px;height:12px;border:1px solid #50364430;border-radius:50%}
+#temperature-here[hidden]{display:none}
+#map.weather-on .halo{fill:#fff8f0}

@@ -17,31 +17,32 @@ download('download-records','cherry-bloom-records.csv',csv(reports),'text/csv;ch
 function observed(id){
  return reports.filter(r=>r.site_id===id&&r.date<=view&&r.date>=run.year+'-01-01').sort((a,b)=>b.date.localeCompare(a.date))[0];
 }
-function phase(f){
+function phase(f,day=view){
  if(!f?.stages)return -1;
- if(f.stages[5]?.[1]&&view>=plus(f.stages[5][1],7))return 7;
- return f.stages.reduce((k,d,i)=>d?.[1]&&d[1]<=view?i+1:k,0);
+ if(f.stages[5]?.[1]&&day>=plus(f.stages[5][1],7))return 7;
+ return f.stages.reduce((k,d,i)=>d?.[1]&&d[1]<=day?i+1:k,0);
 }
 function identity(s){
  const h=hash(s.site_id);
- return {tone:h%6+(replay?6:0),angle:(h%49)-24,size:23+((h>>>8)%1100)/100};
+ return {angle:(h%21)-10,size:28+((h>>>8)%900)/100};
 }
 function markInfo(s){
  const f=run.sites[s.site_id],k=phase(f);
  return (k<0?'Viewing site only':stageNames[k]+' · Peak '+fmt(f.stages[5][1]))+' · '+fmt(view);
 }
 function fieldNotes(s){
- const f=run.sites[s.site_id],st=phase(f),{tone,angle}=identity(s),o=observed(s.site_id);
+ const f=run.sites[s.site_id],st=phase(f),{angle}=identity(s),o=observed(s.site_id);
+ const temp='<div id="temperature-here" hidden></div>';
  const obs=$('compare').checked&&o?'<div class="reported">◆ &nbsp;<a href="'+esc(o.source_url)+'" target="_blank" rel="noopener">Reported '+fmt(o.date)+'</a> · '+esc(pretty(o.event))+'<br><small>'+esc(o.taxon||'Yoshino')+' · '+esc(pretty(o.date_role))+'</small></div>':'';
- if(st<0)return '<div class="reading"><b>Viewing site only</b><p>'+esc(f?.reason||'No model run for this site and year.')+'</p>'+obs+weather(f)+'</div>';
+ if(st<0)return temp+'<div class="reading"><b>Viewing site only</b><p>'+esc(f?.reason||'No model run for this site and year.')+'</p>'+obs+weather(f)+'</div>';
  const peak=f.stages[5],local=s.site_id===DC;
  let label=local?'Tidal Basin · Yoshino':(f.family==='mixed'?'Regional proxy · mixed or uncertain':'Regional proxy · '+f.family);
- return '<div class="reading"><div class="readtop">'+jewel(st,tone,69,angle)+'<div><small>'+fmt(view,true)+' · Estimated</small><strong>'+stageNames[st]+'</strong></div></div>'+
+ return temp+'<div class="reading"><div class="readtop">'+blossom(st,69,angle)+'<div><small>'+fmt(view,true)+' · Estimated</small><strong>'+stageNames[st]+'</strong></div></div>'+
  '<div class="readpeak"><span>'+(f.known?.[5]?'Observed peak':'Estimated peak')+'</span><b>'+fmt(peak[1],true)+'</b></div>'+
  (f.known?.[5]?'':'<div class="band">80% range &nbsp; '+fmt(peak[0])+' – '+fmt(peak[2])+'</div>')+
  '<p class="meta">'+label+'<br>'+(local?'Locally tested':'Exploratory · uncalibrated range')+' · '+(run.kind==='legacy'?'Legacy HRRR run':fmt(f.issued)+' issue')+'</p>'+
  (f.p7!=null?'<p class="odds"><b>'+f.p7+'%</b> chance of peak during '+fmt(f.issued)+' – '+fmt(plus(f.issued,6))+'</p>':'')+
- obs+'<details><summary>Six flowering stages</summary>'+f.stages.map((q,i)=>'<div class="step">'+jewel(i+1,tone,24)+'<span>'+stageNames[i+1]+'</span><b>'+(q?fmt(q[1]):'—')+(f.known?.[i]?' ◆':'')+'</b></div>').join('')+'</details>'+weather(f)+'</div>';
+ obs+'<details><summary>Six flowering stages</summary>'+f.stages.map((q,i)=>'<div class="step">'+blossom(i+1,24)+'<span>'+stageNames[i+1]+'</span><b>'+(q?fmt(q[1]):'—')+(f.known?.[i]?' ◆':'')+'</b></div>').join('')+'</details>'+weather(f)+'</div>';
 }
 function weather(f){
  if(!f?.temperature)return '';
@@ -49,7 +50,8 @@ function weather(f){
 }
 function locate(){
  // Cluster in projected space. Preserve exact coordinates and the selected site.
- const buckets=new Map(),factor=Math.min(2.1,Math.max(1,780/$('map').getBoundingClientRect().width)),cell=29*factor/scale;
+ const buckets=new Map(),factor=Math.min(2.2,Math.max(1,760/$('map').getBoundingClientRect().width)),cell=31*factor/scale;
+ halo.attr('r',20*factor/scale);
  const allowed=new Set(visible.map(d=>d.site_id));
  const priority=[...visible].sort((a,b)=>Number(b.site_id===selected)-Number(a.site_id===selected));
  for(const d of priority){
@@ -81,37 +83,9 @@ function choose(d){
  if(d.cluster.length>1){const a=d.cluster;select(d.site_id);fitPoints(a);}
  else select(d.site_id);
 }
-function paint(){
- view=plus(run.issue,Number($('timeline').value));
- $('viewDate').textContent=fmt(view,true);
- $('timeline').setAttribute('aria-valuetext',fmt(view,true));
- const color=replay?6:0;
- $('spray').innerHTML=spray(color);
- $('guide').innerHTML=stageNames.map((s,i)=>'<div>'+jewel(i,color+[1,3,4,2,0,3,1,4][i],44)+'<span>'+s+'</span></div>').join('');
- pins.each(function(s){
-  const id=s.site_id,f=run.sites[id],i=phase(f),m=identity(s),o=$('compare').checked&&observed(id);
-  const stamp=i<0?'noModel':'j'+m.tone+'s'+i;
-  this.innerHTML='<circle r="17" fill="transparent"/><use class="metal" href="#'+stamp+'" transform="rotate('+m.angle+') scale('+(m.size/58)+')"/>'+
-    (o?'<path d="M-12 -16l5 5-5 5-5-5Z" fill="#dda42e" stroke="#553418" stroke-width="1.4"/>':'')+
-    '<g class="clusterNum"><circle cx="11" cy="10" r="8.3" fill="var(--deep)" stroke="white" stroke-width="1.3"/><text x="11" y="13.4" fill="white" text-anchor="middle" font-weight="700" font-size="10"></text></g>';
- });
- locate();
- renderDetail(sites.find(s=>s.site_id===selected));
- const n=Object.values(run.sites).filter(f=>f.stages).length;
- const label={legacy:'Legacy replay · Tidal Basin only',hindcast:'Reconstructed forecast',outlook:'Preseason outlook · historical spring weather',forecast:'Seven-day forecast + seasonal outlook'}[run.kind]||'Archived forecast';
- const stale=!replay&&LIVE.next&&new Date()>new Date(LIVE.next+'T17:00Z');
- $('forecastCaption').textContent=(stale?'Update overdue · last verified data · ':'')+label+' · '+fmt(run.issue,true)+' · '+n+' projections';
- $('gotoPeak').disabled=!run.sites[selected]?.stages?.[5]?.[1];
-}
-function setRun(){
- run=replay?ARCHIVE[$('runChoice').value]:LIVE;
- $('timeline').max=Math.max(7,between(run.issue,run.year+'-06-30'));
- $('timeline').value=0;
- paint();
-}
 function setYear(){
  $('runChoice').replaceChildren();
- for(const [k,b] of Object.entries(ARCHIVE).filter(([,b])=>b.year===Number($('springYear').value)).sort((a,b)=>a[1].issue.localeCompare(b[1].issue))){
+ for(const [k,b] of Object.entries(ARCHIVE).filter(([,b])=>b.year===Number($('springYear').value)).sort((a,b)=>Number(a[1].kind==='legacy')-Number(b[1].kind==='legacy')||a[1].issue.localeCompare(b[1].issue))){
   $('runChoice').add(new Option(fmt(b.issue)+' · '+({legacy:'Legacy',hindcast:'HRRR + GEFS'}[b.kind]||'As issued'),k));
  }
  setRun();
@@ -135,8 +109,7 @@ function setup(){
  [...new Set(Object.values(ARCHIVE).map(r=>r.year))].sort((a,b)=>b-a).forEach(y=>$('springYear').add(new Option(y,y)));
  $('now').onclick=()=>mode(false);$('past').onclick=()=>mode(true);
  $('springYear').onchange=setYear;$('runChoice').onchange=setRun;
- $('timeline').oninput=paint;$('compare').onchange=paint;
- $('gotoPeak').onclick=()=>{const d=run.sites[selected]?.stages?.[5]?.[1];if(d){$('timeline').value=between(run.issue,d);paint();}};
+ setupMotion();
  stageNames.slice(1,7).forEach(s=>$('metricStage').add(new Option(s,s)));
  $('metricStage').selectedIndex=5;
  $('metricStage').onchange=$('metricDate').onchange=report;

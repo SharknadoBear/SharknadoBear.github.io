@@ -1,59 +1,88 @@
-// Original enamel miniatures. Shared SVG definitions keep hundreds of blooms lightweight.
-const tones=[
- ['#ffdfdb','#ee8293','#a73352'],['#ffc2d3','#e94776','#882044'],
- ['#ff9da8','#d3214d','#7e1032'],['#ffe3e8','#fa99b5','#aa4471'],
- ['#ffc4b7','#e95663','#963544'],['#ffccdc','#bd2964','#701542'],
- ['#ddfffb','#50cfc4','#13697d'],['#8be1ff','#1b8fd8','#153977'],
- ['#8dbbff','#2350bd','#18246b'],['#b2f5ff','#59b8dd','#194985'],
- ['#93f6ec','#2592ae','#0d4c74'],['#8ddaf8','#2845a4','#19154d']
-];
+// A single fivefold botanical glyph, sampled continuously from rest to petal fall.
 const stageNames=['Dormant','Green buds','Florets visible','Florets extend','Stems lengthen','Puffy white','Peak bloom','Petal fall'];
-const ink=(id)=>'url(#'+id+')';
-const R=(n,fn)=>Array.from({length:n},(_,i)=>fn(i)).join('');
-function gradient(id,colors,radial=false) {
- const tag=radial?'radialGradient':'linearGradient';
- return '<'+tag+' id="'+id+'" '+(radial?'cx="32%" cy="24%" r="82%"':'x1="0%" y1="0%" x2="82%" y2="95%"')+'>'+colors.map((c,i)=>'<stop offset="'+(i/(colors.length-1))+'" stop-color="'+c+'"/>').join('')+'</'+tag+'>';
-}
-function defs(){
- let str=gradient('au',['#692c22','#f7be94','#fffce0','#b26948','#ffe5b4','#774026'])+
- gradient('ag',['#243a56','#efffff','#ffffff','#7794a4','#f5ffff','#15304f'])+
- gradient('jade',['#c8f0c3','#48a58b','#125447'],true)+
- gradient('gem',['#fffefa','#ffde67','#c57916','#713212'],true)+
- gradient('pearl',['#fff','#fff9f4','#d5ccc7','#77646f'],true);
- for(const [i,pal] of tones.entries()){
-  const met=i<6?'au':'ag';
-  str+=gradient('p'+i,pal,true)+gradient('q'+i,[pal[2],pal[1],pal[0]])+
-  '<g id="petal'+i+'"><path d="M0 2 C-8 -3 -18 -14 -14 -22 Q-10 -31 0 -25 Q11 -32 14 -22 C18 -11 7 -4 0 2Z" fill="url(#p'+i+')" stroke="url(#'+met+')" stroke-width="1.5"/><path d="M-11 -14 Q-15 -28 -3 -24 Q-11 -23 -11 -14" fill="white" opacity=".82"/><path d="M0 1 Q3 -12 12 -17 Q9 -8 0 1" fill="url(#q'+i+')" opacity=".78"/></g>';
-  for(let k=0;k<8;k++){
-   let g='<g id="j'+i+'s'+k+'" stroke-linejoin="round" stroke="url(#'+met+')" stroke-width="1.6">';
-   const leaf='<path d="M0 17Q-22 19 -26 -4 Q-5 -4 0 17" fill="url(#jade)"/><path d="M-24 -3L-1 16" stroke-width="1" fill="none"/>';
-   if(k===0||k===1){
-    g+='<path d="M-8 27 Q1 21 0 11" stroke-width="4" fill="none"/>'+leaf;
-    if(k===1)g+='<g transform="scale(-1 1)">'+leaf+'</g>';
-    g+='<path d="M0 -25 C-34 -8 -12 18 0 18 C13 18 33 -9 0 -25" fill="url(#'+(k?'jade':'p'+i)+')"/><path d="M0 -24Q17 -4 0 17Q-9 -3 0 -24" fill="url(#'+(k?'p'+i:'q'+i)+')"/><path d="M-12 -4 Q-12 -12 -5 -16" stroke="#fff" stroke-width="2" opacity=".8" fill="none"/>';
-   }else if(k<=4){
-    g+='<path d="M0 27Q-2 16 0 9" stroke-width="4" fill="none"/>';
-    if(k===4)g+='<g transform="translate(-2 2) scale(.7)">'+leaf+'</g>';
-    g+=R(3,n=>'<g transform="translate(0 '+(k===4?-17:12)+') rotate('+((n-1)*(22+(k-2)*11)+(k===4?180:0))+')"><path d="M0 0L0 '+(-5-(k-2)*5)+'" stroke-width="3"/><g transform="translate(0 '+(-6-(k-2)*5)+') scale(.60 .74)"><use href="#petal'+i+'"/><circle cy="-9" r="4" fill="url(#pearl)" stroke-width=".8"/></g></g>');
-   }else{
-    if(k===7)g+='<g transform="translate(-4 -4) rotate(-40)">'+leaf+'</g>';
-    const count=k===7?3:5;
-    g+=R(count,n=>'<use href="#petal'+i+'" transform="rotate('+(72*n+8)+') scale('+(k===5?'.82 .73':'.97 1')+')"/>');
-    if(k===5) g+=R(5,n=>'<use href="#petal'+i+'" transform="rotate('+(72*n+44)+') scale(.66 .56)" opacity=".96"/>');
-    if(k===7)g+='<use href="#petal'+i+'" transform="translate(-16 16) rotate(-61) scale(.49)"/>';
-    if(k===6)g+=R(10,n=>'<g transform="rotate('+(36*n)+')"><path d="M0 0V-12" stroke-width="1"/><circle cy="-12" r="1.65" fill="#f9dc90" stroke-width=".6"/></g>');
-    g+='<circle r="'+(k===5?11:8)+'" fill="url(#'+(k===5?'pearl':'gem')+')" stroke-width="2"/>'+R(6,n=>'<circle cy="-5" transform="rotate('+(n*60)+')" r="2.55" stroke-width=".6" fill="url(#'+(i%3===0||k===5?'pearl':'gem')+')"/>')+'<circle r="2.9" fill="#fff9cf" stroke-width=".7"/>';
-   }
-   str+=g+'</g>';
-  }
+// Flat Yoshino palette. Each stage has one set of ink and fill colors in every view.
+// Petal, vein, sepal, center. Dormancy keeps the atlas's warm grey.
+const bloomInk='#71515a';
+const stagePaint=[
+ ['#a29a96','#c8bfba','#938784','#d8ccc6'],
+ ['#bac798','#d3ddae','#9fae7d','#e5e5bd'],
+ ['#ebe6bc','#f8f1d3','#b6c392','#e4bc8e'],
+ ['#f8dcd9','#efb8bf','#b1bd8c','#e4b184'],
+ ['#f3b6c7','#da8ea2','#bd9c86','#e7b18a'],
+ ['#ffeef1','#f9d7df','#dca4ab','#efbf91'],
+ ['#fff9f6','#fbe0e2','#cb9097','#e4a66c'],
+ ['#d49b98','#b97979','#a77877','#eab29b']
+].map(([petal,vein,leaf,center])=>'--petal:'+petal+';--vein:'+vein+';--leaf:'+leaf+';--center:'+center);
+function setFlowerFrame(node,shape,stage){
+ const href=stamp(shape);
+ if(node.getAttribute('href')!==href)node.setAttribute('href',href);
+ if(node.paintStage!==stage){
+   node.setAttribute('style',stagePaint[stage]||'');
+   node.paintStage=stage;
  }
- return str+'<g id="noModel"><path d="M0 -16 14 0 0 16 -14 0Z" fill="url(#pearl)" stroke="#705964" stroke-width="2.5"/></g>';
+ node.position=shape;
 }
-function jewel(stage,tone,size,angle=0){
- return '<svg aria-hidden="true" viewBox="-34 -34 68 68" width="'+size+'" height="'+size+'"><use href="#j'+tone+'s'+stage+'" transform="rotate('+angle+')"/></svg>';
+// Only these geometric values interpolate. The eight original silhouettes stay fixed.
+// Radius, width, base, tip split, sepal length and width, center, stamen reach.
+const forms=[
+ [16,10.9,1,0,14,8,3.4,0],
+ [14,9.2,1,0,21,11,3.4,0],
+ [18,8.7,1,.45,19,8,4,0],
+ [24,9.6,2,1.2,16,6,4.3,0],
+ [28,7.3,11,1.6,11.4,5,4.3,0],
+ [27,17.4,2,1.2,10,5,5,6.7],
+ [31,18.3,1,4.4,9,3.7,6.5,13],
+ [29,9,15,2.4,13,5,3.8,0]
+];
+const tickCount=20;
+const defined=new Set();
+const num=n=>Math.round(n*100)/100;
+const ease=t=>t*t*(3-2*t);
+const five=fn=>Array.from({length:5},(_,i)=>'<g transform="rotate('+i*72+')">'+fn(i)+'</g>').join('');
+const disk=(x,y,r,c)=>'<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+c+'"/>';
+function formAt(t){
+ const k=Math.min(6,Math.floor(t)),u=t-k;
+ return forms[k].map((s,i)=>num(s+(forms[k+1][i]-s)*u));
 }
-function spray(c){
- return '<svg role="img" aria-label="A spray of enamel cherry blossoms" viewBox="0 0 285 153"><g fill="none" stroke="url(#au)" stroke-linecap="round"><path d="M-6 130 Q122 93 174 50T286 29 M88 100 Q115 63 81 12 M156 64 Q184 87 248 93" stroke-width="6"/><path d="M49 114Q49 78 17 61 M191 42 Q177 32 177 3 M124 84Q144 105 137 132" stroke-width="3"/></g>'+
- [[21,60,2,1,.93],[67,104,6,0,1.61],[93,36,6,2,1.19],[143,71,5,4,1.18],[172,16,1,3,.64],[212,44,6,3,1.49],[244,98,4,5,.91],[139,127,6,1,.75],[268,27,0,5,.86]].map(([x,y,k,i,z])=>'<use href="#j'+(i+c)+'s'+k+'" transform="translate('+x+' '+y+') rotate('+(x%60-26)+') scale('+z+')"/>').join('')+'</svg>';
+function assemble(t){
+ const [r,w,base,split,sl,sw,center,fil]=formAt(t);
+ const height=r-base;
+ // Petal tips are mirrored Bezier arcs. Each form has identical topology.
+ // Limit both curves to a 72 degree sector so adjacent petals cannot cover each other.
+ const y1=base+height*.19,y2=r-height*.35,y3=r-height*.15;
+ const a=Math.min(.66*w,.712*y1),b=Math.min(w,.712*y2),c=Math.min(w*.8,.712*y3);
+ const petal='M0 '+(-base)+' C'+[-a,-y1,-b,-y2,-c,-y3].map(num).join(' ')+
+  ' Q'+[-w*.56,-r-height*.135,0,-r+split].map(num).join(' ')+
+  ' Q'+[w*.56,-r-height*.135,c,-y3].map(num).join(' ')+
+  ' C'+[b,-y2,a,-y1,0,-base].map(num).join(' ')+'Z';
+ const leaf='M0 0 Q'+[-sw*1.16,-sl*.5,0,-sl].map(num).join(' ')+' Q'+[sw*1.16,-sl*.5,0,0].map(num).join(' ')+'Z';
+ const tip=num(-base-height*.56);
+ const vein='M0 '+(-base)+' Q'+[num(-w*.33),tip+2,0,tip].join(' ')+' Q'+[num(w*.33),tip+2,0,-base].join(' ')+'Z';
+ // Reveal the leaves and stems by growing their geometry, without fading the paint.
+ const stems=Math.max(0,Math.min(1,(t-2)/1.5,6.88-t));
+ const back=t>0?five(()=>'<path d="'+leaf+'" transform="rotate(36) scale('+num(Math.min(1,t))+')" fill="var(--leaf)" stroke="'+bloomInk+'" stroke-width="1.45"/>'):'';
+ const shafts=stems>0?five(()=>'<path d="M0 0 V-'+(base+4)+'" stroke="'+bloomInk+'" stroke-width="'+num(2.7*stems)+'"/>'):'';
+ const flowers=five(()=>'<path d="'+petal+'" fill="var(--petal)" stroke="'+bloomInk+'" stroke-width="1.9" stroke-linejoin="round"/>'+
+   '<path d="'+vein+'" fill="var(--vein)"/>');
+ const stamens=fil>0?five(()=>'<path d="M0 0 L0 -'+fil+'" stroke="'+bloomInk+'" stroke-width="1.55"/>'+disk(0,-fil,1.87,'#d89668')):'';
+ return back+shafts+flowers+stamens+disk(0,0,center,bloomInk)+disk(0,0,num(center*.62),'var(--center)');
 }
-document.getElementById('metals').innerHTML='<defs>'+defs()+'</defs>';
+const svgNS='http://www.w3.org/2000/svg';
+const frames=document.getElementById('petal-frames');
+frames.innerHTML='<g id="noModel"><path d="M0 -15 14 0 0 15 -14 0Z" fill="#fcf7ef" stroke="#746b75" stroke-width="3"/></g>';
+function stamp(stage){
+ if(stage<0)return '#noModel';
+ const k=Math.round(Math.min(7,stage)*tickCount),id='bud-'+k;
+ if(!defined.has(k)){
+  const g=document.createElementNS(svgNS,'g');
+  g.id=id;g.innerHTML=assemble(k/tickCount);frames.appendChild(g);defined.add(k);
+ }
+ return '#'+id;
+}
+function blossom(stage,size,angle=0){
+ return '<svg aria-hidden="true" viewBox="-34 -34 68 68" width="'+size+'" height="'+size+'"><use class="flower-face" style="'+(stagePaint[stage]||'')+'" href="'+stamp(stage)+'" transform="rotate('+angle+')"/></svg>';
+}
+function spray(){
+ return '<svg aria-hidden="true" viewBox="0 0 202 86"><g fill="#a8b486"><path d="M56 39 Q31 8 9 16 Q22 41 56 39 M110 54 Q144 50 151 80 Q123 76 110 54 M125 28 Q139 2 169 7 Q151 28 125 28 M49 58 Q42 81 18 80 Q23 57 49 58"/></g>'+
+ [[58,47,5,.93],[102,37,6,1.13],[155,46,4,.72],[182,25,0,.57],[19,48,2,.42]].map(([x,y,k,z])=>'<use href="'+stamp(k)+'" style="'+stagePaint[k]+'" transform="translate('+x+' '+y+') rotate('+(x%54-23)+') scale('+z+')"/>').join('')+'</svg>';
+}

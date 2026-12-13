@@ -20,7 +20,7 @@ eleventyExcludeFromCollections: true
 .review-panel{margin-top:20px;border:1px solid var(--line);border-radius:12px;background:white;overflow:hidden}.review-panel summary{cursor:pointer;padding:17px 22px;font-weight:600}.review-panel p{padding:0 22px;font-size:12px;color:var(--muted)}.review-panel td{width:auto;max-width:460px}.review-panel .table-scroll{max-height:360px}#latest-review{font-size:12px;background:var(--pale);padding:14px 18px;border-radius:10px}#held-la-rows td:first-child{white-space:nowrap}.candidate-control{display:flex;flex-wrap:wrap;gap:5px 15px;padding:6px 22px;font-size:12px}.candidate-control input{accent-color:#a76619}.amber-ring{display:inline-block;width:10px;height:10px;border:2px solid #ae6a1e;border-radius:50%;vertical-align:middle;margin:0 4px}.held-pin{fill:#fff9ed;stroke:#ae6a1e;stroke-width:2;vector-effect:non-scaling-stroke;cursor:pointer}.held-pin:focus,.held-pin:hover{fill:#ffe3ad}.held-badge{background:#fff1d7;color:#85511b}#held-review-view{background:#fff1d7}.review-panel .candidate-button{border:0;background:none;padding:0;color:#85511b;font:inherit;text-align:left;text-decoration:underline;cursor:pointer}</style>
 <link rel="stylesheet" href="../../../assets/cherry/atlas.css"></head>
 <body>
-<svg id="metals" width="0" height="0" aria-hidden="true" style="position:absolute"></svg>
+<svg width="0" height="0" aria-hidden="true" style="position:absolute"><defs id="petal-frames"></defs></svg>
 <header>
  <div class="cover">
  <div class="eyebrow"><a href="../#cherry-blossom-atlas">← Bear’s Den</a> &nbsp; / &nbsp; FIELD ATLAS &nbsp; / &nbsp; UNITED STATES</div>
@@ -35,17 +35,28 @@ eleventyExcludeFromCollections: true
  <div class="modes"><button id="now" aria-pressed="true">Live forecast</button><button id="past" aria-pressed="false">Historical replay</button></div>
  <label id="yearWrap" hidden>Spring <select id="springYear"></select></label>
  <label id="runWrap" hidden>Issued <select id="runChoice"></select></label>
- <div class="dates"><label for="timeline" id="viewDate"></label><input id="timeline" type="range" min="0" value="0" aria-label="Map date"><button id="gotoPeak" title="Jump to this site’s estimated peak">Peak ↗</button></div>
+ <div class="dates"><button id="playSeason" class="play" aria-label="Play spring" title="Play the season" aria-pressed="false">▶</button><label for="timeline" id="viewDate"></label><input id="timeline" type="range" min="0" value="0" aria-label="Map date"><button id="gotoPeak" title="Jump to this site’s estimated peak">Peak ↗</button></div>
  <label class="compare"><input type="checkbox" id="compare" checked> Observations</label>
 </section>
-<div class="under"><span id="forecastCaption" aria-live="polite"></span><a href="#performance">How accurate is it? ↓</a></div>
+<div class="under"><span id="forecastCaption" aria-live="polite"></span><a href="#performance">Accuracy ↓</a></div>
 
 <div class="layout">
  <section class="map-card" aria-label="Map of cherry blossom viewing sites">
-  <div class="map-top"><strong class="map-title" id="map-title">Across the United States</strong><span class="legend">◆ Reported &nbsp; ◇ Site only &nbsp; • Numbered groups zoom in</span></div>
-  <div class="map-wrap"><svg id="map" viewBox="0 0 960 590" role="group" aria-label="Interactive United States map with flowering estimates"></svg><div class="map-controls"><button id="zoom-in" aria-label="Zoom in">+</button><button id="zoom-out" aria-label="Zoom out">−</button><button id="reset">U.S. view</button><button id="city-sites-view">New city parks ↗</button><button id="montgomery-view">Montgomery Parks ↗</button><button id="held-review-view">28 candidate review ↗</button><button id="new-sites-view">Louisiana review ↗</button></div></div>
+  <div class="map-top"><strong class="map-title" id="map-title">Across the United States</strong><span class="legend">◆ Reported &nbsp; ◇ Site only</span></div>
+  <div class="map-wrap"><svg id="map" viewBox="0 0 960 590" role="group" aria-label="Interactive United States map with flowering estimates"></svg><div class="map-controls"><button id="zoom-in" aria-label="Zoom in">+</button><button id="zoom-out" aria-label="Zoom out">−</button><button id="reset">U.S. view</button></div></div>
+<section class="bloom-guide" aria-label="Flowering stages">
+ <div class="guide-head">
+  <div id="guide-icon" aria-hidden="true"></div>
+  <div class="guide-label"><div id="guideSource"></div><strong id="stageName"></strong><span id="stageDate"></span></div>
+  <button id="playStages" class="play" aria-pressed="false">▶ Stages</button>
+ </div>
+ <div id="guide" role="group" aria-label="Choose a stage to hold"></div>
+ <div class="guide-foot"><span id="stageHint" aria-live="polite"></span><button id="resumeMap" hidden>Follow date</button></div>
+</section>
+<details class="atlas-tools"><summary>Park inventories &amp; map tools</summary>
+ <div class="map-controls"><button id="city-sites-view">New city parks ↗</button><button id="montgomery-view">Montgomery Parks ↗</button><button id="held-review-view">28 candidate review ↗</button><button id="new-sites-view">Louisiana review ↗</button></div>
   <div class="candidate-control"><label><input id="show-held" type="checkbox"> Show 28 held candidates <span class="amber-ring"></span></label><span id="held-visible-count" class="subtle">Hidden · not approved viewing sites</span></div><div class="inventory-summary" id="inventory-summary">Choose an inventory provider below, or select a site to explore tree locations.</div>
-  <div id="guide" aria-label="Estimated flowering stage"></div><div class="map-note"><span>Select a jewel or search the catalogue below.</span><span>Shape shows stage. Size and tone are decorative.</span></div>
+  </details>
  </section>
  <aside class="detail" id="detail" aria-label="Selected site details" aria-live="polite"></aside>
 </div>
@@ -59,7 +70,7 @@ eleventyExcludeFromCollections: true
 <details class="review-panel" id="remaining-review">
 <summary>October review: 28 held candidates · IA 17 / SD 6 / NE 3 / VT 2</summary>
 <p>No candidates were promoted. Five close pairs were checked; none is a confirmed physical-tree duplicate. Two Rock Rapids records share coordinates but have different IDs and trunk diameters. Their identities remain separate. Source updates were merged into existing records.</p>
-<p>Select a source ID to inspect a candidate. Amber rings show research locations and do not establish permission to visit. Jeweled markers remain the accepted viewing-site catalogue. <a id="download-held-current" href="#">Download all 28 decisions and coordinates ↓</a></p>
+<p>Select a source ID to inspect a candidate. Amber rings show research locations and do not establish permission to visit. Flower markers remain the accepted viewing-site catalogue. <a id="download-held-current" href="#">Download all 28 decisions and coordinates ↓</a></p>
 <div class="table-scroll"><table><thead><tr><th>Candidate / location</th><th>Reported cherry</th><th>Why held</th></tr></thead><tbody id="held-current-rows"></tbody></table></div>
 </details>
 <details class="review-panel" id="louisiana-review">
@@ -80,10 +91,11 @@ eleventyExcludeFromCollections: true
 <div class="table-scroll"><table class="metrics"><thead><tr><th>Experiment</th><th>Cases</th><th>Mean absolute error</th><th>RMSE</th><th>Bias</th><th>80% coverage</th><th>Mean width</th></tr></thead><tbody id="metrics"></tbody></table></div>
 <p class="subtle">Errors and interval widths in days. Positive bias means late. Hindsight experiments replace either the first two local days, the days after the seven-day forecast, or all future weather with observed station temperatures. The first two local days approximate the HRRR period. The external check covers two individual collections in Seattle and Grand Rapids, including a weeping Higan report under review. It is exploratory.</p>
 <details><summary>Weather, plant development and uncertainty</summary>
+<p>The temperature layer shows a 21 UTC snapshot of air temperature 2 m above ground for each of seven dates in the 06 UTC forecast. The first two days use <a href="https://rapidrefresh.noaa.gov/hrrr/">HRRR</a> at leads of 15 and 39 hours across the contiguous states. The <a href="https://registry.opendata.aws/noaa-gefs/">GEFS</a> ensemble mean covers Alaska, Hawaii, any HRRR gaps and days three to seven. Move over a state or tap the background to sample the grid. The background smooths HRRR to about 12 km. The site card samples the original HRRR grid or interpolates the original GEFS mean at 21 UTC before smoothing. Local daily lows and highs appear separately. The map colors show a single moment and do not change the bloom calculations.</p>
 <p>Replays start at 06 UTC on March 1 and 15. We use hourly HRRR 2 m air temperatures through forecast hour 48, then interpolate 31 GEFS temperature paths from three-hourly fields. Hawaii uses GEFS alone. Forecasts use each site’s local day, extending the first model value back to midnight when necessary. An earlier-season station correction is applied when at least two matching cycles exist. The 48-hour comparison holds the last available HRRR value to the end of the second local day.</p>
 <p>The Tidal Basin model learns the heat needed to reach six stages from prior complete seasons since 2004. It adds daily warmth above 5 °C using the midpoint of the high and low from February 1 or the last recorded stage. A separate candidate accumulates winter chilling before spring heat. The 2017 frost season is excluded from training. Replays use the previous day’s reported stage as known. Exact historical posting times are unavailable. Station temperatures come from the latest quality-controlled archive with a four-day reporting allowance. Gaps and later weather come from the previous 30 seasons. These are reconstructions, not archived public advisories.</p>
 <p>Each estimate combines 31 weather paths with 30 past seasons, resampling heat requirements by year. The range spans the central 80% of scenarios. Outside D.C., Japanese flowering cherry and Yoshino observations inform regional heat adjustments. An additional log-scale spread of 0.28 for matched groups or 0.40 for mixed or unknown collections represents transfer uncertainty. These ranges need local validation. Weather stations, park elevation and tree microclimates can differ. The marker changes to petal fall seven days after modeled peak as an illustration.</p>
-<p>Winter outlooks before the February heat clock use historical spring weather. The displayed seven-day weather can change without changing the spring estimate. Flower shape shows the estimated stage on the chosen date. Color and size variations are decorative. Observations use their reported dates, including dated status reports that do not establish a transition.</p></details>
+<p>Winter outlooks before the February heat clock use historical spring weather. The displayed seven-day weather can change without changing the spring estimate. The six modeled stages run from green buds through peak bloom. A closed flower marks dates before the first stage. The map switches to petal fall seven days after peak as a visual convention. The model does not predict when petals drop. Each stage has the same shape and color in the forecast and historical replay. Marker size varies by site for legibility. Observations use their reported dates, including dated status reports that do not establish a transition.</p></details>
 <p class="downloads"><a href="../../../assets/cherry/evaluation.csv" download>All scored forecasts ↓</a> · <a href="../../../assets/cherry/tidal-basin-hindcasts.csv" download>2015–26 benchmark ↓</a> · <a href="../../../assets/cherry/bloom-model.html">Original D.C. report ↗</a> · <a href="../../../assets/cherry/live.json" download>Current data ↓</a></p>
 <p class="subtle">Sources &nbsp; <a href="https://www.nps.gov/subjects/cherryblossom/bloom-watch.htm">NPS Bloom Watch</a> · <a href="https://doi.org/10.5066/F78S4N1V">USA-NPN &amp; Nature’s Notebook, 2009–21</a> · <a href="https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily">NOAA stations</a> · <a href="https://rapidrefresh.noaa.gov/hrrr/">HRRR</a> · <a href="https://registry.opendata.aws/noaa-gefs/">GEFS</a> · <a href="https://doi.org/10.1371/journal.pone.0027439">Chung et al., 2011</a></p>
 </section>
@@ -102,6 +114,9 @@ eleventyExcludeFromCollections: true
 <script src="../../../assets/cherry/live.js"></script>
 <script src="../../../assets/cherry/catalogue.js"></script>
 <script src="../../../assets/cherry/view.js"></script>
+<script src="../../../assets/cherry/temperature-data.js"></script>
+<script src="../../../assets/cherry/temperature.js"></script>
+<script src="../../../assets/cherry/motion.js"></script>
 <script>
 filter();select(selected);setup();
 window.atlasQA={siteCount:sites.length,projected:sites.filter(s=>projection([s.longitude,s.latitude])).length,recordCount:DATA.records.length};
