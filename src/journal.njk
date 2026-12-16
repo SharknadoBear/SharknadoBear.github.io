@@ -1,7 +1,33 @@
 ---
 layout: layouts/base.njk
 title: Mud Pond
-description: Field notes, personal projects, small discoveries, and occasional memes from Bear’s Den.
+description: Yicheng Huang’s publications and related FVCOM-MP code.
 permalink: /journal/
 ---
-<section class="journal-page shell"><a class="back-link" href="/">← Back to the den</a><header class="page-heading"><p class="eyebrow">MUD POND / ALL THE INTERESTING BITS</p><h1>Mud Pond</h1><p class="lead">Some things become projects. Some things just deserve a page.<br> There’s room for both here.</p></header><div class="journal-types" aria-label="Topics in Mud Pond"><span>Field notes</span><span>Project updates</span><span>Small discoveries</span><span>Memes & miscellany</span></div>{% if collections.journal.length %}{% set entries = collections.journal %}{% include "entry-list.njk" %}{% else %}<div class="journal-page-empty"><span class="page-corner" aria-hidden="true"></span><span class="hand-note">this page is deliberately unwritten</span><h2>The kettle’s on.<br> The notebook’s open.</h2><p>Essays, experiments, observations, and the occasional meme will live here.<br> For now, have a wander through the Rabbit Holes.</p><a class="text-link" href="/#projects">Explore Rabbit Holes <span aria-hidden="true">↗</span></a></div>{% endif %}</section>
+<section class="journal-page shell">
+  <a class="back-link" href="/">← Back to the den</a>
+  <header class="page-heading">
+    <p class="eyebrow" style="text-transform: none">Bear's Publications</p>
+    <h1>Mud Pond</h1>
+    <p class="lead"><a class="text-link" href="https://orcid.org/0000-0002-6661-2021">ORCID</a></p>
+  </header>
+  <ul class="prose" aria-label="Publications">
+    <li><strong>Assessing the Influence of Ocean–Wind–Wave Coupling on Marine Boundary Layer Wind Dynamics</strong><br><small>2026 · <a href="https://doi.org/10.1175/MWR-D-25-0239.1" style="overflow-wrap: anywhere">10.1175/MWR-D-25-0239.1</a></small></li>
+    <li><strong>Partition-Buffered Leaching of 6PPD-Quinone from Tire Wear Particles</strong><br><small>2026 · <a href="https://doi.org/10.1021/acs.est.6c08101" style="overflow-wrap: anywhere">10.1021/acs.est.6c08101</a> · <a href="https://github.com/SharknadoBear/LDRD_EST_paper_archive">6PPD-Q archive</a></small></li>
+    <li><strong>A traffic-informed screening framework for prioritizing tire and road wear particle monitoring and mitigation in the Delaware River Basin</strong><br><small>2026 · <a href="https://doi.org/10.1016/j.jenvman.2026.131126" style="overflow-wrap: anywhere">10.1016/j.jenvman.2026.131126</a></small></li>
+    <li><strong>Coupled watershed and estuary modeling of microplastic transport and retention in the Delaware river basin</strong><br><small>2026 · <a href="https://doi.org/10.1038/s41598-026-57910-7" style="overflow-wrap: anywhere">10.1038/s41598-026-57910-7</a> · <a href="https://github.com/SharknadoBear/FVCOM_MP">FVCOM-MP code</a></small></li>
+    <li><strong>Evaluating the effect of meso/submesoscale current–wave interactions on wave energy resource characterization at northeast U.S. coast</strong><br><small>2026 · <a href="https://doi.org/10.1016/j.renene.2026.125751" style="overflow-wrap: anywhere">10.1016/j.renene.2026.125751</a></small></li>
+    <li><strong>Modeling the microplastic distribution along the Delaware River Estuary: Accumulation patterns and hydrodynamic influences</strong><br><small>2025 · <a href="https://doi.org/10.1016/j.marpolbul.2025.118074" style="overflow-wrap: anywhere">10.1016/j.marpolbul.2025.118074</a> · <a href="https://github.com/SharknadoBear/FVCOM_MP">FVCOM-MP code</a></small></li>
+    <li><strong>Tidal stream energy resource characterization for powering the blue economy application for southeastern Alaska</strong><br><small>2025 · <a href="https://doi.org/10.1016/j.renene.2025.122617" style="overflow-wrap: anywhere">10.1016/j.renene.2025.122617</a></small></li>
+    <li><strong>Quantifying the influence of size, shape, and density of microplastics on their transport modes: A modeling approach</strong><br><small>2024 · <a href="https://doi.org/10.1016/j.marpolbul.2024.116461" style="overflow-wrap: anywhere">10.1016/j.marpolbul.2024.116461</a> · <a href="https://github.com/SharknadoBear/FVCOM_MP">FVCOM-MP code</a></small></li>
+    <li><strong>Streaming controlled by meniscus shape</strong><br><small>2020 · <a href="https://doi.org/10.1017/jfm.2020.281" style="overflow-wrap: anywhere">10.1017/jfm.2020.281</a></small></li>
+    <li><strong>Lossless Kerr-phase gate in a quantum-well system via tunneling interference effect for weak fields</strong><br><small>2015 · <a href="https://doi.org/10.1103/physreva.91.063838" style="overflow-wrap: anywhere">10.1103/physreva.91.063838</a></small></li>
+  </ul>
+  {% if collections.journal.length %}
+    <section aria-labelledby="field-notes">
+      <h2 id="field-notes">Field notes</h2>
+      {% set entries = collections.journal %}
+      {% include "entry-list.njk" %}
+    </section>
+  {% endif %}
+</section>
