@@ -38,7 +38,7 @@ eleventyExcludeFromCollections: true
  <div class="dates"><button id="playSeason" class="play" aria-label="Play spring" title="Play the season" aria-pressed="false">▶</button><label for="timeline" id="viewDate"></label><input id="timeline" type="range" min="0" value="0" aria-label="Map date"><button id="gotoPeak" title="Jump to this site’s estimated peak">Peak ↗</button></div>
  <label class="compare"><input type="checkbox" id="compare" checked> Observations</label>
 </section>
-<div class="under"><span id="forecastCaption" aria-live="polite"></span><a href="#performance">Accuracy ↓</a></div>
+<div class="under"><span id="forecastCaption" aria-live="polite"></span><span><a href="#field-notes">Field notes ↓</a> &nbsp; · &nbsp; <a href="#performance">Accuracy ↓</a></span></div>
 
 <div class="layout">
  <section class="map-card" aria-label="Map of cherry blossom viewing sites">
@@ -60,6 +60,13 @@ eleventyExcludeFromCollections: true
  </section>
  <aside class="detail" id="detail" aria-label="Selected site details" aria-live="polite"></aside>
 </div>
+
+<section class="review-panel" id="field-notes" aria-labelledby="field-notes-title">
+ <div class="catalog-head"><div><div class="eyebrow">Field notes / Off-season observations</div><h2 class="catalog-title" id="field-notes-title">December blossoms on Roosevelt Island</h2></div></div>
+ <p><time datetime="2026-12-15">December 15, 2026</time> · Roosevelt Island, New York City</p>
+ <p>Cherry blossoms were photographed on the island after a warm spell. The report describes autumn-flowering cherries, which can open some buds in fall and bloom again in spring. The exact trees and their locations on the island were not verified.</p>
+ <p>This is an off-season sighting, not a spring bloom stage or an input to the spring forecast. <a href="https://newyorktoday.net/why-new-yorkers-are-seeing-trees-blooming-in-december/">Read the report and see the dated photograph ↗</a></p>
+</section>
 
 <p class="subtle" id="latest-review"><strong>New city inventories:</strong> 62 new viewing sites in Seattle, Boston and Denver, plus one existing arboretum enriched with tree evidence. 502 additional mapped records; 77 candidates remain held. <a href="#city-review">Review this expansion ↓</a> · <a href="../../../assets/cherry/REVIEW_v0.11.md" target="_blank" rel="noopener">Evidence and sources ↗</a></p>
 <details class="review-panel" id="city-review">
