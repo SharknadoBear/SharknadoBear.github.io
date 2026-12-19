@@ -102,9 +102,3 @@ h2{font-size:46px}h3{font-size:34px}
 .pet-package-list li{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:4px 12px;border-bottom:1px solid var(--line);padding:6px 0}
 .pet-zip-download{color:var(--ink);font:600 25px/1.2 var(--hand);padding-block:4px}
 .pet-zip-size{color:#565c50;font-size:.8em;white-space:nowrap}
-
-/* The Den soundtrack */
-.den-soundtrack{margin-top:20px;max-width:360px}
-.den-soundtrack .text-link{display:inline-block;white-space:normal}
-.den-soundtrack .text-link span:first-child{margin-left:0;margin-right:4px}
-.den-soundtrack iframe:not([hidden]){display:block;margin-top:10px;width:100%;height:203px;border:0;border-radius:3px}
