@@ -538,5 +538,29 @@
     "imageSha256": "96b85f2c4b124417d16f291a5d097c2b23f4d37f34ddf27d179dc36f0d677630",
     "idCardSha256": "7b4d7594c18c01933e2c8baf5cf50176f01cb046019a0fbfd9e24d49ecbd55e8",
     "petPackage": null
+  },
+  {
+    "slug": "spoke",
+    "name": "Spoke",
+    "image": "/assets/plushie-ids/spoke/front.webp",
+    "imageAlt": "Front of Spoke's Bear's Den novelty ID card",
+    "width": 1200,
+    "height": 757,
+    "idCard": "/assets/plushie-ids/spoke/id-card.pdf",
+    "imageSha256": "93a4bec3ab2a4e889b6569a940f2deefd7df88455889585fa5ccc09fd8479a41",
+    "idCardSha256": "a39fe5db8101795e8803941d4caeb0b5a9f3f1564ddb07e4eac1ef31901f4d3e",
+    "petPackage": null
+  },
+  {
+    "slug": "yahaha",
+    "name": "Yahaha",
+    "image": "/assets/plushie-ids/yahaha/front.webp",
+    "imageAlt": "Front of Yahaha's Bear's Den novelty ID card",
+    "width": 1200,
+    "height": 757,
+    "idCard": "/assets/plushie-ids/yahaha/id-card.pdf",
+    "imageSha256": "867961899d514ca982c4ea5832041fa1d8a68114749bccde36640e15214b1292",
+    "idCardSha256": "b4fc6df0b5f073113f81dc96555b94b38cbacd8dc4bd1da89a0de5ddfbc35443",
+    "petPackage": null
   }
 ]
