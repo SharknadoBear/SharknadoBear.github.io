@@ -19,7 +19,7 @@ art: plushies
   </div>
   <div class="resident-grid">
     {% for resident in plushieIds %}
-    <article class="resident-card" aria-labelledby="resident-{{ resident.slug }}">
+    <article class="resident-card"{% if codexPets.byResident[resident.slug] %} id="pet-{{ resident.slug }}"{% endif %} aria-labelledby="resident-{{ resident.slug }}">
       <h3 id="resident-{{ resident.slug }}">{{ resident.name | escape }}</h3>
       <a class="resident-image-link" href="{{ resident.image | escape }}" target="_blank" rel="noopener" aria-label="View {{ resident.name | escape }}'s full-size ID front (opens in a new tab)">
         <img src="{{ resident.image | escape }}" alt="{{ resident.imageAlt | escape }}" width="{{ resident.width }}" height="{{ resident.height }}" loading="lazy" decoding="async">
@@ -48,9 +48,10 @@ art: plushies
       <h2 id="codex-pets-title">Codex pet skins</h2>
       </div>
   </div>
+  {% set extraPets = codexPets.packages | rejectattr("residentSlug") %}
   <div class="pet-install">
     <h3>Bring a pet into Codex</h3>
-    <p>Download the pet ZIP from its resident card above or from the link below. In a Codex chat that can access your Downloads folder, attach the ZIP or paste its file path, then paste this prompt.</p>
+    <p>Download the pet ZIP from its resident card above{% if extraPets.length %} or from the list below{% endif %}. In a Codex chat that can access your Downloads folder, attach the ZIP or paste its file path, then paste this prompt.</p>
     <div class="pet-script-box">
       <label for="codex-pet-prompt">CODEX INSTALL PROMPT</label>
       <textarea id="codex-pet-prompt" rows="8" readonly spellcheck="false">Install this ZIP as a local pet for my desktop Codex app. Read the ZIP’s pet.json for the name and description, then create a native pet manifest using the installed app’s hatch-pet contract.
@@ -63,13 +64,12 @@ For a v2 app, use final/spritesheet-extended.png (1536 × 2288) and set spriteVe
     <p class="pet-install-note"><strong>ChatGPT Work on the web:</strong> Unzip the package and upload <code>final/spritesheet-v1.png</code> in Settings → Personalization → Pet → Select pet → Upload pet, if available. The web uploader takes the PNG, not the ZIP. <a href="https://learn.chatgpt.com/docs/pets">OpenAI Pets guide</a></p>
   </div>
   <figure id="plushie-id-token-estimates" style="margin-block: 1.5rem 2rem">
-    <a href="/assets/images/plushie-id-token-estimates.png" target="_blank" rel="noopener" style="display: block; cursor: zoom-in">
-      <img src="/assets/images/plushie-id-token-estimates.png" width="3500" height="2211" loading="lazy" decoding="async"
-           alt="Open the full-size chart in a new tab. Per-card estimates were highest for Cookie Monster and lowest for Pumpkin. Arrows mark the November and December 2026 model changes.">
+    <a href="/assets/images/plushie-id-token-estimates.png?v=standard-44" target="_blank" rel="noopener" style="display: block; cursor: zoom-in">
+      <img src="/assets/images/plushie-id-token-estimates.png?v=standard-44" width="3600" height="2480" loading="lazy" decoding="async"
+           alt="Open the full-size chart in a new tab. Standard API-equivalent token estimates for 44 IDs range from $0.64 to $10.66 per card. Arrows mark the November and December 2026 model changes.">
     </a>
-    <figcaption class="pet-install-note">Estimated token costs for 29 cards made with the reusable Plushie ID skill. The chart excludes Codex pet creation and shows no billed charges.</figcaption>
+    <figcaption class="pet-install-note">These 44 Standard API-equivalent estimates use each model’s token rates for the reusable Plushie ID skill. The comparison excludes the Bear 5.5 prototype and Codex pet creation. Image generation and other tool fees are unpriced. Actual charges are unknown.</figcaption>
   </figure>
-  {% set extraPets = codexPets.packages | rejectattr("residentSlug") %}
   {% if extraPets.length %}
   <h3>Pets without an ID card</h3>
   <ul class="pet-package-list">

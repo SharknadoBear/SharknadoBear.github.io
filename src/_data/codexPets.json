@@ -100,7 +100,7 @@
     {
       "slug": "pig-3",
       "name": "Pig 3",
-      "residentSlug": null,
+      "residentSlug": "pig-3",
       "file": "pig-3-pet-package.zip",
       "sizeMB": 9.9,
       "sha256": "524b61c1a426b3370627978ee8f6579dc37af400d48396b80d573727fc4b5361"
@@ -175,6 +175,7 @@
     "gengar": "gangar-pet-package.zip",
     "monk-ode": "monk-ode-pet-package.zip",
     "moski-bear": "moski-bear-pet-package.zip",
+    "pig-3": "pig-3-pet-package.zip",
     "pig-boss": "pig-boss-pet-package.zip",
     "piggy": "piggy-pet-package.zip",
     "pumpkin": "pumpkin-pet-package.zip",
