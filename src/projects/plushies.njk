@@ -70,6 +70,25 @@ For a v2 app, use final/spritesheet-extended.png (1536 × 2288) and set spriteVe
     </a>
     <figcaption class="pet-install-note">These 44 Standard API-equivalent estimates use each model’s token rates for the reusable Plushie ID skill. The comparison excludes the Bear 5.5 prototype and Codex pet creation. Image generation and other tool fees are unpriced. Actual charges are unknown.</figcaption>
   </figure>
+  <section id="plushie-id-pricing" class="id-pricing" aria-labelledby="id-pricing-title">
+    <h3 id="id-pricing-title">How we estimate each card’s cost</h3>
+    <p>For each response, <strong>I</strong> counts all input tokens, <strong>C</strong> counts the cached part of that input and <strong>O</strong> counts output tokens, including reasoning.</p>
+    <p class="id-equation"><span>USD = [(I − C) × input rate</span> <span>+ C × cached rate</span> <span>+ O × output rate]</span> <span>÷ 1,000,000</span></p>
+    <table>
+      <caption>Standard API rates in USD per million tokens</caption>
+      <thead>
+        <tr><th scope="col">Model</th><th scope="col">Input</th><th scope="col">Cached</th><th scope="col">Output</th></tr>
+      </thead>
+      <tbody>
+        <tr><th scope="row"><a href="https://developers.openai.com/api/docs/models/gpt-6-astra">GPT-6 Astra</a></th><td>$10</td><td>$1</td><td>$50</td></tr>
+        <tr><th scope="row"><a href="https://developers.openai.com/api/docs/models/gpt-6.2-astra">GPT-6.2 Astra</a></th><td>$8</td><td>$0.40</td><td>$40</td></tr>
+        <tr><th scope="row"><a href="https://developers.openai.com/api/docs/models/gpt-6.3-astra">GPT-6.3 Astra</a></th><td>$8</td><td>$0.40</td><td>$40</td></tr>
+        <tr><th scope="row">GPT-6.3 Astra, long context</th><td>$16</td><td>$0.80</td><td>$60</td></tr>
+      </tbody>
+    </table>
+    <p>Two GPT-6.3 Astra requests exceeded 272,000 input tokens. The long-context rates apply to each entire request.</p>
+    <p>Each card includes its own responses, retries and revisions. We split shared photo intake and setup equally among the 15 cards made on Dec 19. We round each card’s estimate to cents after allocation.</p>
+  </section>
   {% if extraPets.length %}
   <h3>Pets without an ID card</h3>
   <ul class="pet-package-list">
