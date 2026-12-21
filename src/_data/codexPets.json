@@ -160,6 +160,38 @@
       "file": "tom-nook-pet-package.zip",
       "sizeMB": 10.6,
       "sha256": "66d6dc70d1dcc63ce62cd090fd93069d6e8a6267348f0b1af14f421a9db1f098"
+    },
+    {
+      "slug": "snow-bear",
+      "name": "Snow Bear",
+      "residentSlug": "snow-bear",
+      "file": "snow-bear-pet-package.zip",
+      "sizeMB": 9.1,
+      "sha256": "b52b79e472b86e1c343799ca39bf86d190cfbffa9ae98e27e7e447df3b401126"
+    },
+    {
+      "slug": "snakey",
+      "name": "Snakey",
+      "residentSlug": "snakey",
+      "file": "snakey-pet-package.zip",
+      "sizeMB": 10.1,
+      "sha256": "bdb5b76b3e638581a145c57e133423cf4922e306ab5c1cf2e41a405793590b0d"
+    },
+    {
+      "slug": "capy-1",
+      "name": "Capy 1",
+      "residentSlug": "capy-1",
+      "file": "capy-1-pet-package.zip",
+      "sizeMB": 10.3,
+      "sha256": "f3929464141e19d2c19e29e0c4e1ac4f6c86997ca4fe95481c4099e6215473c8"
+    },
+    {
+      "slug": "chris-tree",
+      "name": "Chris Tree",
+      "residentSlug": "chris-tree",
+      "file": "chris-tree-pet-package.zip",
+      "sizeMB": 8.7,
+      "sha256": "739b519bbe60146b64cb736f8c68331b16d0c64499d1566f8cf5c0b4006454be"
     }
   ],
   "byResident": {
@@ -182,6 +214,10 @@
     "shark-1": "shark-1-pet-package.zip",
     "shark-2": "shark-2-pet-package.zip",
     "shark-6": "shark-6-pet-package.zip",
-    "tom-nook": "tom-nook-pet-package.zip"
+    "tom-nook": "tom-nook-pet-package.zip",
+    "snow-bear": "snow-bear-pet-package.zip",
+    "snakey": "snakey-pet-package.zip",
+    "capy-1": "capy-1-pet-package.zip",
+    "chris-tree": "chris-tree-pet-package.zip"
   }
 }

@@ -63,6 +63,64 @@ For a v2 app, use final/spritesheet-extended.png (1536 × 2288) and set spriteVe
     <p class="pet-install-note"><strong>Desktop:</strong> Use the prompt above in Codex on the computer where you want the pet. Desktop pets are stored locally.</p>
     <p class="pet-install-note"><strong>ChatGPT Work on the web:</strong> Unzip the package and upload <code>final/spritesheet-v1.png</code> in Settings → Personalization → Pet → Select pet → Upload pet, if available. The web uploader takes the PNG, not the ZIP. <a href="https://learn.chatgpt.com/docs/pets">OpenAI Pets guide</a></p>
   </div>
+  <section id="codex-pet-token-estimates" aria-labelledby="pet-cost-title" style="margin-block: 2.5rem 3rem">
+    <h3 id="pet-cost-title">What did each pet skin cost in text tokens?</h3>
+    <figure style="margin: 1rem 0">
+      <a href="/assets/images/codex-pet-token-estimates.svg" target="_blank" rel="noopener" style="display: block; cursor: zoom-in">
+        <img src="/assets/images/codex-pet-token-estimates.svg" width="1600" height="1110" loading="lazy" decoding="async"
+             alt="Open the full chart in a new tab. Standard text estimates by start time for 24 pet attempts. The 22 completed cases range from $1.02 to $10.69. Two image-service blocks stopped at $1.39 and $0.19.">
+      </a>
+      <figcaption class="pet-install-note">Dots mark completed skins. Diamonds show the text used before the image service stopped two attempts. Arrows mark the recorded model switches. Each group worked on different plushies, so the price differences cannot tell us how much the model alone mattered.</figcaption>
+    </figure>
+    <details class="id-pricing">
+      <summary style="cursor: pointer"><strong>Read the 24 estimates and how we calculated them</strong></summary>
+      <p>We counted each recorded parent and worker response once within its case, including retries and unsuccessful attempts. For each response we priced uncached input, cached input and output at the model’s <a href="https://developers.openai.com/api/docs/pricing/">Standard API rates</a>. We rounded each case to cents after adding its responses.</p>
+      <p>Per million tokens, those three rates were $10, $1 and $50 for <a href="https://developers.openai.com/api/docs/models/gpt-6-astra">GPT-6 Astra</a> and $8, $0.40 and $40 for <a href="https://developers.openai.com/api/docs/models/gpt-6.2-astra">GPT-6.2 Astra</a> and <a href="https://developers.openai.com/api/docs/models/gpt-6.3-astra">GPT-6.3 Astra</a>. No request exceeded 272,000 input tokens including cached input. Above that threshold the entire request uses twice the input and cache rates and 1.5 times the output rate.</p>
+      <p>Image generation costs, other tool fees and actual charges are unknown. The estimates exclude setup outside case times and work on this page. Completion means the skin was packaged locally. Only selected packages are available for download.</p>
+      <table>
+        <caption>GPT-6 Astra · Dec 20, 2026</caption>
+        <thead><tr><th scope="col">Case</th><th scope="col">Start (PST)</th><th scope="col">Outcome</th><th scope="col">USD</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">C01</th><td>07:00:15</td><td>Complete</td><td>$10.69</td></tr>
+          <tr><th scope="row">C02</th><td>07:20:15</td><td>Complete</td><td>$9.21</td></tr>
+          <tr><th scope="row">C03</th><td>07:35:07</td><td>Complete</td><td>$3.94</td></tr>
+          <tr><th scope="row">C04</th><td>07:47:06</td><td>Complete</td><td>$6.09</td></tr>
+          <tr><th scope="row">C05</th><td>08:01:15</td><td>Complete</td><td>$7.53</td></tr>
+          <tr><th scope="row">C06</th><td>08:19:16</td><td>Complete</td><td>$3.95</td></tr>
+          <tr><th scope="row">C07</th><td>08:33:02</td><td>Complete</td><td>$5.52</td></tr>
+          <tr><th scope="row">C08</th><td>08:46:20</td><td><strong>Blocked</strong></td><td>$1.39</td></tr>
+        </tbody>
+      </table>
+      <table>
+        <caption>GPT-6.2 Astra · Dec 20, 2026</caption>
+        <thead><tr><th scope="col">Case</th><th scope="col">Start (PST)</th><th scope="col">Outcome</th><th scope="col">USD</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">C09</th><td>08:52:59</td><td>Complete</td><td>$2.16</td></tr>
+          <tr><th scope="row">C10</th><td>09:07:31</td><td>Complete</td><td>$1.02</td></tr>
+          <tr><th scope="row">C11</th><td>09:18:23</td><td>Complete</td><td>$3.40</td></tr>
+          <tr><th scope="row">C12</th><td>09:25:57</td><td>Complete</td><td>$2.83</td></tr>
+          <tr><th scope="row">C13</th><td>09:33:29</td><td>Complete</td><td>$2.64</td></tr>
+          <tr><th scope="row">C14</th><td>09:40:57</td><td><strong>Blocked</strong></td><td>$0.19</td></tr>
+          <tr><th scope="row">C15</th><td>09:42:12</td><td>Complete</td><td>$4.94</td></tr>
+          <tr><th scope="row">C16</th><td>09:52:34</td><td>Complete</td><td>$1.94</td></tr>
+        </tbody>
+      </table>
+      <table>
+        <caption>GPT-6.3 Astra · Dec 20, 2026</caption>
+        <thead><tr><th scope="col">Case</th><th scope="col">Start (PST)</th><th scope="col">Outcome</th><th scope="col">USD</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">C17</th><td>16:28:03</td><td>Complete</td><td>$3.32</td></tr>
+          <tr><th scope="row">C18</th><td>16:35:50</td><td>Complete</td><td>$3.13</td></tr>
+          <tr><th scope="row">C19</th><td>16:44:24</td><td>Complete</td><td>$2.87</td></tr>
+          <tr><th scope="row">C20</th><td>16:52:06</td><td>Complete</td><td>$3.03</td></tr>
+          <tr><th scope="row">C21</th><td>17:00:04</td><td>Complete</td><td>$3.28</td></tr>
+          <tr><th scope="row">C22</th><td>17:07:53</td><td>Complete</td><td>$3.67</td></tr>
+          <tr><th scope="row">C23</th><td>17:15:25</td><td>Complete</td><td>$5.37</td></tr>
+          <tr><th scope="row">C24</th><td>17:24:16</td><td>Complete</td><td>$4.19</td></tr>
+        </tbody>
+      </table>
+    </details>
+  </section>
   <figure id="plushie-id-token-estimates" style="margin-block: 1.5rem 2rem">
     <a href="/assets/images/plushie-id-token-estimates.png?v=standard-46" target="_blank" rel="noopener" style="display: block; cursor: zoom-in">
       <img src="/assets/images/plushie-id-token-estimates.png?v=standard-46" width="3600" height="2688" loading="lazy" decoding="async"
