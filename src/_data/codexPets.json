@@ -192,6 +192,150 @@
       "file": "chris-tree-pet-package.zip",
       "sizeMB": 8.7,
       "sha256": "739b519bbe60146b64cb736f8c68331b16d0c64499d1566f8cf5c0b4006454be"
+    },
+    {
+      "slug": "bear-5",
+      "name": "Bear 5",
+      "residentSlug": "bear-5",
+      "file": "bear-5-pet-package.zip",
+      "sizeMB": 12.0,
+      "sha256": "300160160536e21a276c2985e7ff9a0b8323b06b4f5b3629ff2470deb5cddeb5"
+    },
+    {
+      "slug": "shark-7",
+      "name": "Shark 7",
+      "residentSlug": "shark-7",
+      "file": "shark-7-pet-package.zip",
+      "sizeMB": 7.6,
+      "sha256": "97cd88143eaf6803a6ed522d013f2ed785a47a6ebd655c91ff7fca6838eb95b0"
+    },
+    {
+      "slug": "shark-8",
+      "name": "Shark 8",
+      "residentSlug": "shark-8",
+      "file": "shark-8-pet-package.zip",
+      "sizeMB": 8.0,
+      "sha256": "173e7b55f1c56eee3f280ae0ab65412d5d95b2746b7dd6bdddc2507f5c0cb946"
+    },
+    {
+      "slug": "hat-hachiware",
+      "name": "Hat Hachiware",
+      "residentSlug": "hat-hachiware",
+      "file": "hat-hachiware-pet-package.zip",
+      "sizeMB": 8.3,
+      "sha256": "5ab4eeb9a8fe79ad7ff176a6126210037f1fa0edd2dca68277238232a2f0055a"
+    },
+    {
+      "slug": "wolfie",
+      "name": "Wolfie",
+      "residentSlug": "wolfie",
+      "file": "wolfie-pet-package.zip",
+      "sizeMB": 9.6,
+      "sha256": "a9f3bde69aea99ac62d9cbcdd867df5747b3a84a89816f222ecde7278f36daee"
+    },
+    {
+      "slug": "captain-bug",
+      "name": "Captain Bug",
+      "residentSlug": "captain-bug",
+      "file": "captain-bug-pet-package.zip",
+      "sizeMB": 9.7,
+      "sha256": "ebf6ac15750732f667c425cccaa7e43d13bd470e243cd058ff7d99dded595b2d"
+    },
+    {
+      "slug": "bear-24",
+      "name": "Bear 24",
+      "residentSlug": "bear-24",
+      "file": "bear-24-pet-package.zip",
+      "sizeMB": 8.6,
+      "sha256": "0b4cd045fb93ef180ad08a9eff192c4b21f5b9b7eb1f922fc6cc2a9d36c9a097"
+    },
+    {
+      "slug": "bear-27",
+      "name": "Bear 27",
+      "residentSlug": "bear-27",
+      "file": "bear-27-pet-package.zip",
+      "sizeMB": 12.4,
+      "sha256": "85e4ea9d433b74814272a0aa59189e9b5df9f6e446c893d0274fe88e7a57341d"
+    },
+    {
+      "slug": "shark-3",
+      "name": "Shark 3",
+      "residentSlug": "shark-3",
+      "file": "shark-3-pet-package.zip",
+      "sizeMB": 10.0,
+      "sha256": "bedf71ce21292f8b8b2e23a6e330915016f299bb970a3ccbc8880d0d55994a70"
+    },
+    {
+      "slug": "super-hachiware",
+      "name": "Super Hachiware",
+      "residentSlug": "super-hachiware",
+      "file": "super-hachiware-pet-package.zip",
+      "sizeMB": 11.3,
+      "sha256": "cbe12c5d5ccda52040320a3f1f2a704ac30646cb6cfdcd5f3271c1f50a36c2d6"
+    },
+    {
+      "slug": "squid-usagi",
+      "name": "Squid Usagi",
+      "residentSlug": "squid-usagi",
+      "file": "squid-usagi-pet-package.zip",
+      "sizeMB": 10.2,
+      "sha256": "3b053096b40469ee3f291e8a95c13215bd5c2bf31bb76c74f4847be91bec6857"
+    },
+    {
+      "slug": "al-ode",
+      "name": "Al Ode",
+      "residentSlug": "al-ode",
+      "file": "al-ode-pet-package.zip",
+      "sizeMB": 10.1,
+      "sha256": "69f12d12c041d8ea1269bdde9a4253da022990b0a21115f05cc088cb432daa55"
+    },
+    {
+      "slug": "bread-bear",
+      "name": "Bread Bear",
+      "residentSlug": "bread-bear",
+      "file": "bread-bear-pet-package.zip",
+      "sizeMB": 11.9,
+      "sha256": "080e4965e7e4f1a690878fd3cae32e5fe31ea4bf4974345210c9e2b60d363794"
+    },
+    {
+      "slug": "bear-29",
+      "name": "Bear 29",
+      "residentSlug": "bear-29",
+      "file": "bear-29-pet-package.zip",
+      "sizeMB": 9.3,
+      "sha256": "6c267908c738679257b1406561fd7d841ad20321d024c5b2817d8481e060b6a6"
+    },
+    {
+      "slug": "shark-4",
+      "name": "Shark 4",
+      "residentSlug": "shark-4",
+      "file": "shark-4-pet-package.zip",
+      "sizeMB": 10.0,
+      "sha256": "8844727a373f79140497882d882dd6e54f9d5d66a7793c1a449dfa5176a89c53"
+    },
+    {
+      "slug": "maneki-hachiware",
+      "name": "Maneki Hachiware",
+      "residentSlug": "maneki-hachiware",
+      "file": "maneki-hachiware-pet-package.zip",
+      "sizeMB": 11.5,
+      "sha256": "2e9912991d2508ed15c8f4d5e5a8d6499c28e16c1026ca9c2c0e452e5f64f90d"
+    },
+    {
+      "slug": "yolk",
+      "name": "Yolk",
+      "residentSlug": "yolk",
+      "file": "yolk-pet-package.zip",
+      "sizeMB": 12.5,
+      "sha256": "21c884163e9696eb351a0a2e8476eaddb1b9a2bf8090effd1aecdf1bf8c6be06"
+    },
+    {
+      "slug": "cup",
+      "name": "Cup",
+      "residentSlug": "cup",
+      "file": "cup-pet-package.zip",
+      "sizeMB": 11.7,
+      "sha256": "1a6c183cf2d98cc9385b5adbcbe5c11c23be40e68260e82db60c1a3219e46075"
     }
   ],
   "byResident": {
@@ -218,6 +362,24 @@
     "snow-bear": "snow-bear-pet-package.zip",
     "snakey": "snakey-pet-package.zip",
     "capy-1": "capy-1-pet-package.zip",
-    "chris-tree": "chris-tree-pet-package.zip"
+    "chris-tree": "chris-tree-pet-package.zip",
+    "bear-5": "bear-5-pet-package.zip",
+    "shark-7": "shark-7-pet-package.zip",
+    "shark-8": "shark-8-pet-package.zip",
+    "hat-hachiware": "hat-hachiware-pet-package.zip",
+    "wolfie": "wolfie-pet-package.zip",
+    "captain-bug": "captain-bug-pet-package.zip",
+    "bear-24": "bear-24-pet-package.zip",
+    "bear-27": "bear-27-pet-package.zip",
+    "shark-3": "shark-3-pet-package.zip",
+    "super-hachiware": "super-hachiware-pet-package.zip",
+    "squid-usagi": "squid-usagi-pet-package.zip",
+    "al-ode": "al-ode-pet-package.zip",
+    "bread-bear": "bread-bear-pet-package.zip",
+    "bear-29": "bear-29-pet-package.zip",
+    "shark-4": "shark-4-pet-package.zip",
+    "maneki-hachiware": "maneki-hachiware-pet-package.zip",
+    "yolk": "yolk-pet-package.zip",
+    "cup": "cup-pet-package.zip"
   }
 }
